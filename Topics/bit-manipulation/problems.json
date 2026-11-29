@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-29T09:04:09.939Z",
+  "updatedAt": "2026-11-29T09:10:14.544Z",
   "problems": [
     {
       "frontendId": "136",
@@ -84,6 +84,26 @@
           "path": "1930-unique-length-3-palindromic-subsequences/1930-unique-length-3-palindromic-subsequences.java",
           "sha": "dd24dde2e55769c3a2ee5a96067a6fb99c4c8add",
           "lastSyncedAt": "2026-11-10T06:13:46.235Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2220",
+      "title": "Minimum Bit Flips to Convert Number",
+      "slug": "minimum-bit-flips-to-convert-number",
+      "problemName": "2220-minimum-bit-flips-to-convert-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+      "folderPath": "2220-minimum-bit-flips-to-convert-number/",
+      "readmePath": "2220-minimum-bit-flips-to-convert-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2220-minimum-bit-flips-to-convert-number.java",
+          "path": "2220-minimum-bit-flips-to-convert-number/2220-minimum-bit-flips-to-convert-number.java",
+          "sha": "18e694051f001d49f9a0ce889d5d33964a6acc2c",
+          "lastSyncedAt": "2026-11-29T09:10:14.544Z"
         }
       ]
     }
