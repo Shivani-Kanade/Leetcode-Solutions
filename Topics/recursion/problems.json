@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-29T09:14:09.328Z",
+  "updatedAt": "2026-11-29T09:20:14.014Z",
   "problems": [
     {
       "frontendId": "231",
@@ -43,7 +43,7 @@
           "filename": "0342-power-of-four.java",
           "path": "0342-power-of-four/0342-power-of-four.java",
           "sha": "2d5716f9eefc206b3406cc4bac6a61dbd47be042",
-          "lastSyncedAt": "2026-11-29T09:14:09.328Z"
+          "lastSyncedAt": "2026-11-29T09:20:14.014Z"
         }
       ]
     },
