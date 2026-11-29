@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 110 | 36 | 65 | 9 |
+| 111 | 36 | 66 | 9 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 4 |
 | 2026-11-27 | 5 |
 | 2026-11-28 | 4 |
-| 2026-11-29 | 5 |
+| 2026-11-29 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 57 | 52% |
-| Binary Tree | 27 | 25% |
-| Tree | 27 | 25% |
+| Array | 58 | 52% |
+| Binary Tree | 27 | 24% |
+| Tree | 27 | 24% |
 | Dynamic Programming | 24 | 22% |
 | Hash Table | 20 | 18% |
 | Depth-First Search | 19 | 17% |
 | Sorting | 19 | 17% |
-| Math | 16 | 15% |
-| String | 16 | 15% |
+| Math | 16 | 14% |
+| String | 16 | 14% |
 | Greedy | 12 | 11% |
 
 ## Topics
@@ -51,13 +51,13 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 57 |
-| [Backtracking](Topics/backtracking/) | 6 |
+| [Array](Topics/array/) | 58 |
+| [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 27 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 8 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
