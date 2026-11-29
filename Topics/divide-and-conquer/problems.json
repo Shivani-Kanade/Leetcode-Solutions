@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-10T09:55:02.426Z",
+  "updatedAt": "2026-11-29T09:01:40.845Z",
   "problems": [
     {
       "frontendId": "105",
@@ -24,6 +24,26 @@
           "path": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
           "sha": "ff71ba5f4afb93273884ccc1d9a17761f95e1cdd",
           "lastSyncedAt": "2026-11-01T10:07:02.760Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "problemName": "0191-number-of-1-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+      "folderPath": "0191-number-of-1-bits/",
+      "readmePath": "0191-number-of-1-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0191-number-of-1-bits.java",
+          "path": "0191-number-of-1-bits/0191-number-of-1-bits.java",
+          "sha": "e0d23f7207852ce38c23b80ac2ffdad91bf069a2",
+          "lastSyncedAt": "2026-11-29T09:01:40.845Z"
         }
       ]
     },
