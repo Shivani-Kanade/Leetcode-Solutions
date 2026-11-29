@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-29T09:20:14.014Z",
+  "updatedAt": "2026-11-29T09:26:41.018Z",
   "problems": [
     {
       "frontendId": "136",
@@ -64,6 +64,26 @@
           "path": "0231-power-of-two/0231-power-of-two.java",
           "sha": "15919dd6bf4f3edbfdcb5d698d1b3e27e9671c61",
           "lastSyncedAt": "2026-11-29T08:55:45.385Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "260",
+      "title": "Single Number III",
+      "slug": "single-number-iii",
+      "problemName": "0260-single-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-iii/",
+      "folderPath": "0260-single-number-iii/",
+      "readmePath": "0260-single-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0260-single-number-iii.java",
+          "path": "0260-single-number-iii/0260-single-number-iii.java",
+          "sha": "503d655b73fd45c7235dd9a2e9aa45c0d5812407",
+          "lastSyncedAt": "2026-11-29T09:26:41.018Z"
         }
       ]
     },
