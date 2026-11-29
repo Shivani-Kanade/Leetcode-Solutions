@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-29T09:43:45.642Z",
+  "updatedAt": "2026-11-29T09:58:48.510Z",
   "problems": [
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "0078-subsets/",
+      "readmePath": "0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "0078-subsets/0078-subsets.java",
+          "sha": "6ccbbae7a102c427c37ca61443452073a759cdd5",
+          "lastSyncedAt": "2026-11-29T09:58:48.510Z"
+        }
+      ]
+    },
     {
       "frontendId": "136",
       "title": "Single Number",
