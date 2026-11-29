@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 108 | 35 | 64 | 9 |
+| 109 | 36 | 64 | 9 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 4 |
 | 2026-11-27 | 5 |
 | 2026-11-28 | 4 |
-| 2026-11-29 | 3 |
+| 2026-11-29 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 56 | 52% |
+| Array | 56 | 51% |
 | Binary Tree | 27 | 25% |
 | Tree | 27 | 25% |
 | Dynamic Programming | 24 | 22% |
-| Hash Table | 20 | 19% |
-| Depth-First Search | 19 | 18% |
-| Sorting | 19 | 18% |
+| Hash Table | 20 | 18% |
+| Depth-First Search | 19 | 17% |
+| Sorting | 19 | 17% |
+| Math | 16 | 15% |
 | String | 16 | 15% |
-| Math | 15 | 14% |
 | Greedy | 12 | 11% |
 
 ## Topics
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 27 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 8 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
@@ -82,7 +82,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 16 |
+| [Math](Topics/math/) | 17 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
@@ -93,7 +93,7 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 19 |
