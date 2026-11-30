@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-30T01:59:45.833Z",
+  "updatedAt": "2026-11-30T02:04:48.742Z",
   "problems": [
     {
       "frontendId": "78",
@@ -164,6 +164,26 @@
           "path": "1310-xor-queries-of-a-subarray/1310-xor-queries-of-a-subarray.java",
           "sha": "2aa4325cf83a03a6d0bc1bd640237185baf9aa75",
           "lastSyncedAt": "2026-11-30T01:59:45.833Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1486",
+      "title": "XOR Operation in an Array",
+      "slug": "xor-operation-in-an-array",
+      "problemName": "1486-xor-operation-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-operation-in-an-array/",
+      "folderPath": "1486-xor-operation-in-an-array/",
+      "readmePath": "1486-xor-operation-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1486-xor-operation-in-an-array.java",
+          "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.java",
+          "sha": "23796f9b1ee7dc60dbf2ea3792e87581b7801c3d",
+          "lastSyncedAt": "2026-11-30T02:04:48.742Z"
         }
       ]
     },
