@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 115 | 38 | 68 | 9 |
+| 116 | 38 | 69 | 9 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 5 |
 | 2026-11-28 | 4 |
 | 2026-11-29 | 7 |
-| 2026-11-30 | 3 |
+| 2026-11-30 | 4 |
 
 ## Top Tags
 
@@ -38,9 +38,9 @@ Contains topicwise list of solved problems.
 | Binary Tree | 27 | 23% |
 | Tree | 27 | 23% |
 | Dynamic Programming | 24 | 21% |
-| Depth-First Search | 20 | 17% |
+| Depth-First Search | 21 | 18% |
 | Hash Table | 20 | 17% |
-| Sorting | 19 | 17% |
+| Sorting | 19 | 16% |
 | Math | 17 | 15% |
 | String | 16 | 14% |
 | Prefix Sum | 13 | 11% |
@@ -58,21 +58,21 @@ Contains topicwise list of solved problems.
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 27 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 9 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 10 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 20 |
+| [Depth-First Search](Topics/depth-first-search/) | 21 |
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 25 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
-| [Graph Theory](Topics/graph/) | 1 |
+| [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 12 |
 | [Hash Table](Topics/hash-table/) | 20 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
