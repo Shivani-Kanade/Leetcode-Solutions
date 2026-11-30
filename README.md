@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 112 | 37 | 66 | 9 |
+| 113 | 37 | 67 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 21 days | 21 days | 35 |
+| 22 days | 22 days | 36 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-16 | 1 |
 | 2026-11-17 | 2 |
 | 2026-11-18 | 4 |
 | 2026-11-19 | 3 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 5 |
 | 2026-11-28 | 4 |
 | 2026-11-29 | 7 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 58 | 52% |
+| Array | 59 | 52% |
 | Binary Tree | 27 | 24% |
 | Tree | 27 | 24% |
 | Dynamic Programming | 24 | 21% |
@@ -43,7 +43,7 @@ Contains topicwise list of solved problems.
 | Sorting | 19 | 17% |
 | Math | 16 | 14% |
 | String | 16 | 14% |
-| Greedy | 12 | 11% |
+| Prefix Sum | 13 | 12% |
 
 ## Topics
 
@@ -51,13 +51,13 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 58 |
+| [Array](Topics/array/) | 59 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 27 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 9 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 8 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
@@ -88,7 +88,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 12 |
+| [Prefix Sum](Topics/prefix-sum/) | 13 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
