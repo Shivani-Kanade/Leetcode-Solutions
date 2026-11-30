@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-11-30T07:04:00.721Z",
+  "updatedAt": "2026-11-30T07:40:00.925Z",
   "problems": [
     {
       "frontendId": "100",
@@ -204,6 +204,26 @@
           "path": "0841-keys-and-rooms/0841-keys-and-rooms.java",
           "sha": "3cdfc8248cd1c9656c39f57b4db2502020c5b46b",
           "lastSyncedAt": "2026-11-30T07:04:00.721Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1971",
+      "title": "Find if Path Exists in Graph",
+      "slug": "find-if-path-exists-in-graph",
+      "problemName": "1971-find-if-path-exists-in-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+      "folderPath": "1971-find-if-path-exists-in-graph/",
+      "readmePath": "1971-find-if-path-exists-in-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1971-find-if-path-exists-in-graph.java",
+          "path": "1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph.java",
+          "sha": "cebe39e513765ccb7508a1e0387948120aa04a39",
+          "lastSyncedAt": "2026-11-30T07:40:00.925Z"
         }
       ]
     }
