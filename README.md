@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 113 | 37 | 67 | 9 |
+| 115 | 38 | 68 | 9 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 5 |
 | 2026-11-28 | 4 |
 | 2026-11-29 | 7 |
-| 2026-11-30 | 1 |
+| 2026-11-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 59 | 52% |
-| Binary Tree | 27 | 24% |
-| Tree | 27 | 24% |
+| Array | 59 | 51% |
+| Binary Tree | 27 | 23% |
+| Tree | 27 | 23% |
 | Dynamic Programming | 24 | 21% |
-| Hash Table | 20 | 18% |
-| Depth-First Search | 19 | 17% |
+| Depth-First Search | 20 | 17% |
+| Hash Table | 20 | 17% |
 | Sorting | 19 | 17% |
-| Math | 16 | 14% |
+| Math | 17 | 15% |
 | String | 16 | 14% |
-| Prefix Sum | 13 | 12% |
+| Prefix Sum | 13 | 11% |
 
 ## Topics
 
@@ -57,21 +57,22 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 27 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 10 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 8 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 11 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 9 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 19 |
+| [Depth-First Search](Topics/depth-first-search/) | 20 |
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 25 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 12 |
 | [Hash Table](Topics/hash-table/) | 20 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
@@ -82,7 +83,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 17 |
+| [Math](Topics/math/) | 18 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
@@ -102,4 +103,5 @@ Contains topicwise list of solved problems.
 | [Timsort](Topics/timsort/) | 1 |
 | [Tree](Topics/tree/) | 27 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
+| [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
