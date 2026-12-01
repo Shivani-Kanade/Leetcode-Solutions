@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-01T01:47:34.351Z",
+  "updatedAt": "2026-12-01T01:48:43.097Z",
   "problems": [
     {
       "frontendId": "200",
@@ -23,7 +23,7 @@
           "filename": "0200-number-of-islands.java",
           "path": "0200-number-of-islands/0200-number-of-islands.java",
           "sha": "1e052de4a422f6b158d15402c0ba1b46de783a9f",
-          "lastSyncedAt": "2026-12-01T01:47:34.351Z"
+          "lastSyncedAt": "2026-12-01T01:48:43.097Z"
         }
       ]
     },
