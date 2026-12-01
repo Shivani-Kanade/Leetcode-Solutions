@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-01T05:38:45.859Z",
+  "updatedAt": "2026-12-01T05:38:50.902Z",
   "problems": [
     {
       "frontendId": "547",
@@ -43,7 +43,7 @@
           "filename": "0785-is-graph-bipartite.java",
           "path": "0785-is-graph-bipartite/0785-is-graph-bipartite.java",
           "sha": "0cc21a5b25563fb855638139e72e9b20a3cc614a",
-          "lastSyncedAt": "2026-12-01T05:38:45.859Z"
+          "lastSyncedAt": "2026-12-01T05:38:50.902Z"
         }
       ]
     },
