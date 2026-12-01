@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T01:59:45.833Z",
+  "updatedAt": "2026-12-01T01:47:34.351Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "0198-house-robber/0198-house-robber.java",
           "sha": "7236d2f3ab24afd7a81195df809eb1fb206a3304",
           "lastSyncedAt": "2026-11-18T07:06:54.355Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "200",
+      "title": "Number of Islands",
+      "slug": "number-of-islands",
+      "problemName": "0200-number-of-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+      "folderPath": "0200-number-of-islands/",
+      "readmePath": "0200-number-of-islands/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0200-number-of-islands.java",
+          "path": "0200-number-of-islands/0200-number-of-islands.java",
+          "sha": "1e052de4a422f6b158d15402c0ba1b46de783a9f",
+          "lastSyncedAt": "2026-12-01T01:47:34.351Z"
         }
       ]
     },
