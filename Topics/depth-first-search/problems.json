@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-11-30T07:40:00.925Z",
+  "updatedAt": "2026-12-01T01:47:34.351Z",
   "problems": [
     {
       "frontendId": "94",
@@ -224,6 +224,26 @@
           "path": "0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java",
           "sha": "6d0d83e858e94464f91d54334584d8624b0ab365",
           "lastSyncedAt": "2026-10-31T14:30:53.934Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "200",
+      "title": "Number of Islands",
+      "slug": "number-of-islands",
+      "problemName": "0200-number-of-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+      "folderPath": "0200-number-of-islands/",
+      "readmePath": "0200-number-of-islands/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0200-number-of-islands.java",
+          "path": "0200-number-of-islands/0200-number-of-islands.java",
+          "sha": "1e052de4a422f6b158d15402c0ba1b46de783a9f",
+          "lastSyncedAt": "2026-12-01T01:47:34.351Z"
         }
       ]
     },
