@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 117 | 39 | 69 | 9 |
+| 118 | 39 | 70 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 22 days | 22 days | 36 |
+| 23 days | 23 days | 37 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 2 |
 | 2026-11-18 | 4 |
 | 2026-11-19 | 3 |
 | 2026-11-20 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-11-28 | 4 |
 | 2026-11-29 | 7 |
 | 2026-11-30 | 5 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 59 | 50% |
+| Array | 60 | 51% |
 | Binary Tree | 27 | 23% |
 | Tree | 27 | 23% |
-| Dynamic Programming | 24 | 21% |
-| Depth-First Search | 22 | 19% |
+| Dynamic Programming | 24 | 20% |
+| Depth-First Search | 23 | 19% |
 | Hash Table | 20 | 17% |
 | Sorting | 19 | 16% |
-| Math | 17 | 15% |
+| Math | 17 | 14% |
 | String | 16 | 14% |
 | Prefix Sum | 13 | 11% |
 
@@ -51,21 +51,21 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 59 |
+| [Array](Topics/array/) | 60 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 27 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 11 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 12 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 22 |
+| [Depth-First Search](Topics/depth-first-search/) | 23 |
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 18 |
-| [Matrix](Topics/matrix/) | 3 |
+| [Matrix](Topics/matrix/) | 4 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -103,5 +103,5 @@ Contains topicwise list of solved problems.
 | [Timsort](Topics/timsort/) | 1 |
 | [Tree](Topics/tree/) | 27 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
-| [Union-Find](Topics/union-find/) | 2 |
+| [Union-Find](Topics/union-find/) | 3 |
 <!---LeetHub Summary End-->
