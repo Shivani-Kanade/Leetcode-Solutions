@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-03T10:39:59.635Z",
+  "updatedAt": "2026-12-03T11:50:46.005Z",
   "problems": [
     {
       "frontendId": "207",
@@ -124,6 +124,26 @@
           "path": "0841-keys-and-rooms/0841-keys-and-rooms.java",
           "sha": "3cdfc8248cd1c9656c39f57b4db2502020c5b46b",
           "lastSyncedAt": "2026-12-01T05:05:18.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1514",
+      "title": "Path with Maximum Probability",
+      "slug": "path-with-maximum-probability",
+      "problemName": "1514-path-with-maximum-probability",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-maximum-probability/",
+      "folderPath": "1514-path-with-maximum-probability/",
+      "readmePath": "1514-path-with-maximum-probability/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1514-path-with-maximum-probability.java",
+          "path": "1514-path-with-maximum-probability/1514-path-with-maximum-probability.java",
+          "sha": "ce6e26c6f008c9111f54e9f0b21fb94f3fda202c",
+          "lastSyncedAt": "2026-12-03T11:50:46.005Z"
         }
       ]
     },
