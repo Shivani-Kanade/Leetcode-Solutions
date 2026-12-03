@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T06:20:47.391Z",
+  "updatedAt": "2026-12-03T11:50:46.005Z",
   "problems": [
     {
       "frontendId": "1",
@@ -944,6 +944,26 @@
           "path": "1497-check-if-array-pairs-are-divisible-by-k/1497-check-if-array-pairs-are-divisible-by-k.java",
           "sha": "7c671f1bb424ee133ba8a9a0db3a261eeb7e211f",
           "lastSyncedAt": "2026-11-09T08:13:18.686Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1514",
+      "title": "Path with Maximum Probability",
+      "slug": "path-with-maximum-probability",
+      "problemName": "1514-path-with-maximum-probability",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-maximum-probability/",
+      "folderPath": "1514-path-with-maximum-probability/",
+      "readmePath": "1514-path-with-maximum-probability/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1514-path-with-maximum-probability.java",
+          "path": "1514-path-with-maximum-probability/1514-path-with-maximum-probability.java",
+          "sha": "ce6e26c6f008c9111f54e9f0b21fb94f3fda202c",
+          "lastSyncedAt": "2026-12-03T11:50:46.005Z"
         }
       ]
     },
