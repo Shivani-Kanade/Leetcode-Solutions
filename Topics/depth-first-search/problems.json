@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-03T10:39:59.635Z",
+  "updatedAt": "2026-12-03T12:27:59.121Z",
   "problems": [
     {
       "frontendId": "94",
@@ -524,6 +524,26 @@
           "path": "1382-balance-a-binary-search-tree/1382-balance-a-binary-search-tree.java",
           "sha": "3f218e2a02869dc4aff886515270c6891f626af1",
           "lastSyncedAt": "2026-11-04T10:46:47.667Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "201ae7d73fd04e4bf439e72c9aa4bb2b38299190",
+          "lastSyncedAt": "2026-12-03T12:27:59.121Z"
         }
       ]
     },
