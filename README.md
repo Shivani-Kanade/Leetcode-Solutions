@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 123 | 39 | 75 | 9 |
+| 124 | 39 | 76 | 9 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-11-29 | 7 |
 | 2026-11-30 | 5 |
 | 2026-12-01 | 2 |
-| 2026-12-03 | 4 |
+| 2026-12-03 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 61 | 50% |
+| Array | 62 | 50% |
+| Depth-First Search | 28 | 23% |
 | Binary Tree | 27 | 22% |
-| Depth-First Search | 27 | 22% |
 | Tree | 27 | 22% |
-| Dynamic Programming | 24 | 20% |
+| Dynamic Programming | 24 | 19% |
 | Hash Table | 20 | 16% |
 | Sorting | 19 | 15% |
+| Breadth-First Search | 17 | 14% |
 | Math | 17 | 14% |
-| Breadth-First Search | 16 | 13% |
 | String | 16 | 13% |
 
 ## Topics
@@ -51,24 +51,24 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 61 |
+| [Array](Topics/array/) | 62 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 6 |
+| [Binary Search](Topics/binary-search/) | 7 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 27 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 16 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 17 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 27 |
+| [Depth-First Search](Topics/depth-first-search/) | 28 |
 | [Design](Topics/design/) | 2 |
-| [Dijkstra's Algorithm](Topics/dijkstra/) | 1 |
+| [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
@@ -79,7 +79,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 8 |
 | [Greedy](Topics/greedy/) | 12 |
 | [Hash Table](Topics/hash-table/) | 20 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 9 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 10 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 18 |
-| [Matrix](Topics/matrix/) | 4 |
+| [Matrix](Topics/matrix/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -111,5 +111,5 @@ Contains topicwise list of solved problems.
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 27 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
-| [Union-Find](Topics/union-find/) | 4 |
+| [Union-Find](Topics/union-find/) | 5 |
 <!---LeetHub Summary End-->
