@@ -5,7 +5,7 @@
     "name": "Topological Sort",
     "tagId": "26"
   },
-  "updatedAt": "2026-12-03T08:49:25.218Z",
+  "updatedAt": "2026-12-03T09:09:30.720Z",
   "problems": [
     {
       "frontendId": "207",
@@ -24,6 +24,26 @@
           "path": "0207-course-schedule/0207-course-schedule.java",
           "sha": "cf5c542ba2203ecf37a26db5dc60cb3c8bd6de3e",
           "lastSyncedAt": "2026-12-03T08:49:25.218Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "802",
+      "title": "Find Eventual Safe States",
+      "slug": "find-eventual-safe-states",
+      "problemName": "0802-find-eventual-safe-states",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-eventual-safe-states/",
+      "folderPath": "0802-find-eventual-safe-states/",
+      "readmePath": "0802-find-eventual-safe-states/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0802-find-eventual-safe-states.java",
+          "path": "0802-find-eventual-safe-states/0802-find-eventual-safe-states.java",
+          "sha": "a498751e1c1e40a9eacb772595365cab36ff616a",
+          "lastSyncedAt": "2026-12-03T09:09:30.720Z"
         }
       ]
     }
