@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-01T05:38:50.902Z",
+  "updatedAt": "2026-12-03T12:27:59.121Z",
   "problems": [
     {
       "frontendId": "200",
@@ -64,6 +64,26 @@
           "path": "0785-is-graph-bipartite/0785-is-graph-bipartite.java",
           "sha": "0cc21a5b25563fb855638139e72e9b20a3cc614a",
           "lastSyncedAt": "2026-12-01T05:38:50.902Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "201ae7d73fd04e4bf439e72c9aa4bb2b38299190",
+          "lastSyncedAt": "2026-12-03T12:27:59.121Z"
         }
       ]
     },
