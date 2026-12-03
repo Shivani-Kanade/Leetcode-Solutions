@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T11:50:46.005Z",
+  "updatedAt": "2026-12-03T12:27:59.121Z",
   "problems": [
     {
       "frontendId": "1",
@@ -984,6 +984,26 @@
           "path": "1547-minimum-cost-to-cut-a-stick/1547-minimum-cost-to-cut-a-stick.java",
           "sha": "4c50fd3096d21d445ae83a99267738053011fbf2",
           "lastSyncedAt": "2026-11-26T06:23:03.286Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "201ae7d73fd04e4bf439e72c9aa4bb2b38299190",
+          "lastSyncedAt": "2026-12-03T12:27:59.121Z"
         }
       ]
     },
