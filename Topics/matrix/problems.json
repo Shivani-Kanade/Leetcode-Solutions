@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T01:48:43.097Z",
+  "updatedAt": "2026-12-03T12:27:59.121Z",
   "problems": [
     {
       "frontendId": "37",
@@ -84,6 +84,26 @@
           "path": "1277-count-square-submatrices-with-all-ones/1277-count-square-submatrices-with-all-ones.java",
           "sha": "da50a7781b31b431e2030b64566bc96defc2e64c",
           "lastSyncedAt": "2026-11-19T07:33:20.238Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "201ae7d73fd04e4bf439e72c9aa4bb2b38299190",
+          "lastSyncedAt": "2026-12-03T12:27:59.121Z"
         }
       ]
     }
