@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-04T06:16:47.817Z",
+  "updatedAt": "2026-12-04T07:08:52.555Z",
   "problems": [
     {
       "frontendId": "207",
@@ -164,6 +164,26 @@
           "path": "1514-path-with-maximum-probability/1514-path-with-maximum-probability.java",
           "sha": "ce6e26c6f008c9111f54e9f0b21fb94f3fda202c",
           "lastSyncedAt": "2026-12-03T11:50:46.005Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1584",
+      "title": "Min Cost to Connect All Points",
+      "slug": "min-cost-to-connect-all-points",
+      "problemName": "1584-min-cost-to-connect-all-points",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+      "folderPath": "1584-min-cost-to-connect-all-points/",
+      "readmePath": "1584-min-cost-to-connect-all-points/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1584-min-cost-to-connect-all-points.java",
+          "path": "1584-min-cost-to-connect-all-points/1584-min-cost-to-connect-all-points.java",
+          "sha": "69a6e0327943240de6a1ef49093e50b99c04e0cc",
+          "lastSyncedAt": "2026-12-04T07:08:52.555Z"
         }
       ]
     },
