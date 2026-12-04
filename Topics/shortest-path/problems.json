@@ -5,7 +5,7 @@
     "name": "Shortest Path",
     "tagId": "61076"
   },
-  "updatedAt": "2026-12-04T06:14:00.458Z",
+  "updatedAt": "2026-12-04T06:16:47.817Z",
   "problems": [
     {
       "frontendId": "787",
@@ -23,7 +23,7 @@
           "filename": "0787-cheapest-flights-within-k-stops.java",
           "path": "0787-cheapest-flights-within-k-stops/0787-cheapest-flights-within-k-stops.java",
           "sha": "dc1bbb76c956741090b7eee1741a39018b554df2",
-          "lastSyncedAt": "2026-12-04T06:14:00.458Z"
+          "lastSyncedAt": "2026-12-04T06:16:47.817Z"
         }
       ]
     },
