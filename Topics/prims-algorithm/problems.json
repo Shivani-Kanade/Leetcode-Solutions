@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prims-algorithm",
+    "name": "Prim's Algorithm",
+    "tagId": "67809"
+  },
+  "updatedAt": "2026-12-04T07:08:52.555Z",
+  "problems": [
+    {
+      "frontendId": "1584",
+      "title": "Min Cost to Connect All Points",
+      "slug": "min-cost-to-connect-all-points",
+      "problemName": "1584-min-cost-to-connect-all-points",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+      "folderPath": "1584-min-cost-to-connect-all-points/",
+      "readmePath": "1584-min-cost-to-connect-all-points/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1584-min-cost-to-connect-all-points.java",
+          "path": "1584-min-cost-to-connect-all-points/1584-min-cost-to-connect-all-points.java",
+          "sha": "69a6e0327943240de6a1ef49093e50b99c04e0cc",
+          "lastSyncedAt": "2026-12-04T07:08:52.555Z"
+        }
+      ]
+    }
+  ]
+}
