@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 124 | 39 | 76 | 9 |
+| 125 | 39 | 77 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 23 days | 38 |
+| 2 days | 23 days | 39 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-19 | 3 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 2 |
 | 2026-11-22 | 2 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-11-30 | 5 |
 | 2026-12-01 | 2 |
 | 2026-12-03 | 5 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 62 | 50% |
-| Depth-First Search | 28 | 23% |
+| Depth-First Search | 29 | 23% |
 | Binary Tree | 27 | 22% |
 | Tree | 27 | 22% |
-| Dynamic Programming | 24 | 19% |
+| Dynamic Programming | 25 | 20% |
 | Hash Table | 20 | 16% |
 | Sorting | 19 | 15% |
-| Breadth-First Search | 17 | 14% |
+| Breadth-First Search | 18 | 14% |
 | Math | 17 | 14% |
 | String | 16 | 13% |
 
@@ -59,27 +59,27 @@ Contains topicwise list of solved problems.
 | [Binary Tree](Topics/binary-tree/) | 27 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 17 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 18 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 28 |
+| [Depth-First Search](Topics/depth-first-search/) | 29 |
 | [Design](Topics/design/) | 2 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
-| [Graph Theory](Topics/graph/) | 8 |
+| [Graph Theory](Topics/graph/) | 9 |
 | [Greedy](Topics/greedy/) | 12 |
 | [Hash Table](Topics/hash-table/) | 20 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 10 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
@@ -100,7 +100,7 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
-| [Shortest Path](Topics/shortest-path/) | 1 |
+| [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 19 |
