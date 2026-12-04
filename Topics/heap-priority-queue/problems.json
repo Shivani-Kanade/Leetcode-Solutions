@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-03T12:27:59.121Z",
+  "updatedAt": "2026-12-04T06:14:00.458Z",
   "problems": [
     {
       "frontendId": "215",
@@ -124,6 +124,26 @@
           "path": "0743-network-delay-time/0743-network-delay-time.java",
           "sha": "faa5c0bd67309275cca7f7578ea8f51609aa81a1",
           "lastSyncedAt": "2026-12-03T10:39:59.635Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "787",
+      "title": "Cheapest Flights Within K Stops",
+      "slug": "cheapest-flights-within-k-stops",
+      "problemName": "0787-cheapest-flights-within-k-stops",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+      "folderPath": "0787-cheapest-flights-within-k-stops/",
+      "readmePath": "0787-cheapest-flights-within-k-stops/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0787-cheapest-flights-within-k-stops.java",
+          "path": "0787-cheapest-flights-within-k-stops/0787-cheapest-flights-within-k-stops.java",
+          "sha": "dc1bbb76c956741090b7eee1741a39018b554df2",
+          "lastSyncedAt": "2026-12-04T06:14:00.458Z"
         }
       ]
     },
