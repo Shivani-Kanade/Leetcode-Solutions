@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T12:27:59.121Z",
+  "updatedAt": "2026-12-04T07:08:52.555Z",
   "problems": [
     {
       "frontendId": "1",
@@ -984,6 +984,26 @@
           "path": "1547-minimum-cost-to-cut-a-stick/1547-minimum-cost-to-cut-a-stick.java",
           "sha": "4c50fd3096d21d445ae83a99267738053011fbf2",
           "lastSyncedAt": "2026-11-26T06:23:03.286Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1584",
+      "title": "Min Cost to Connect All Points",
+      "slug": "min-cost-to-connect-all-points",
+      "problemName": "1584-min-cost-to-connect-all-points",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+      "folderPath": "1584-min-cost-to-connect-all-points/",
+      "readmePath": "1584-min-cost-to-connect-all-points/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1584-min-cost-to-connect-all-points.java",
+          "path": "1584-min-cost-to-connect-all-points/1584-min-cost-to-connect-all-points.java",
+          "sha": "69a6e0327943240de6a1ef49093e50b99c04e0cc",
+          "lastSyncedAt": "2026-12-04T07:08:52.555Z"
         }
       ]
     },
