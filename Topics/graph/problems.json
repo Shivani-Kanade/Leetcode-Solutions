@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-05T10:44:43.805Z",
+  "updatedAt": "2026-12-05T10:46:12.712Z",
   "problems": [
     {
       "frontendId": "207",
@@ -203,7 +203,7 @@
           "filename": "1584-min-cost-to-connect-all-points.java",
           "path": "1584-min-cost-to-connect-all-points/1584-min-cost-to-connect-all-points.java",
           "sha": "69a6e0327943240de6a1ef49093e50b99c04e0cc",
-          "lastSyncedAt": "2026-12-04T07:08:52.555Z"
+          "lastSyncedAt": "2026-12-05T10:46:12.712Z"
         }
       ]
     },
