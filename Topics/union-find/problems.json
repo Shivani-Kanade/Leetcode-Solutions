@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-05T10:09:53.203Z",
+  "updatedAt": "2026-12-05T10:44:43.805Z",
   "problems": [
     {
       "frontendId": "200",
@@ -44,6 +44,26 @@
           "path": "0547-number-of-provinces/0547-number-of-provinces.java",
           "sha": "cc72a6e9ba84401a0dfc851cb3866bcc531ffed3",
           "lastSyncedAt": "2026-12-05T10:09:53.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "684",
+      "title": "Redundant Connection",
+      "slug": "redundant-connection",
+      "problemName": "0684-redundant-connection",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/redundant-connection/",
+      "folderPath": "0684-redundant-connection/",
+      "readmePath": "0684-redundant-connection/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0684-redundant-connection.java",
+          "path": "0684-redundant-connection/0684-redundant-connection.java",
+          "sha": "66895b9ea015b41c08c12bf1041a0043ed8e8a28",
+          "lastSyncedAt": "2026-12-05T10:44:43.805Z"
         }
       ]
     },
