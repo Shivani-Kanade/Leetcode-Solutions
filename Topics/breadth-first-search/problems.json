@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-04T06:16:47.817Z",
+  "updatedAt": "2026-12-05T10:09:53.203Z",
   "problems": [
     {
       "frontendId": "100",
@@ -223,7 +223,7 @@
           "filename": "0547-number-of-provinces.java",
           "path": "0547-number-of-provinces/0547-number-of-provinces.java",
           "sha": "cc72a6e9ba84401a0dfc851cb3866bcc531ffed3",
-          "lastSyncedAt": "2026-12-01T04:53:10.121Z"
+          "lastSyncedAt": "2026-12-05T10:09:53.203Z"
         }
       ]
     },
