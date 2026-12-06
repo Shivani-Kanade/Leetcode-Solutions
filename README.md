@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 127 | 39 | 79 | 9 |
+| 129 | 40 | 80 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 23 days | 40 |
+| 4 days | 23 days | 41 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-21 | 2 |
 | 2026-11-22 | 2 |
 | 2026-11-23 | 3 |
 | 2026-11-24 | 4 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-03 | 5 |
 | 2026-12-04 | 2 |
 | 2026-12-05 | 1 |
+| 2026-12-06 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 63 | 50% |
-| Depth-First Search | 30 | 24% |
+| Array | 63 | 49% |
+| Depth-First Search | 30 | 23% |
 | Binary Tree | 27 | 21% |
 | Tree | 27 | 21% |
-| Dynamic Programming | 25 | 20% |
+| Dynamic Programming | 25 | 19% |
 | Hash Table | 20 | 16% |
 | Breadth-First Search | 19 | 15% |
 | Sorting | 19 | 15% |
-| Math | 17 | 13% |
-| String | 16 | 13% |
+| Math | 18 | 14% |
+| String | 16 | 12% |
 
 ## Topics
 
@@ -67,6 +67,7 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
+| [Database](Topics/database/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 30 |
 | [Design](Topics/design/) | 2 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
@@ -85,12 +86,12 @@ Contains topicwise list of solved problems.
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
 | [Kruskal's Algorithm](Topics/kruskals-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 3 |
+| [Linked List](Topics/linked-list/) | 4 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 18 |
+| [Math](Topics/math/) | 19 |
 | [Matrix](Topics/matrix/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
@@ -103,7 +104,7 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
-| [Recursion](Topics/recursion/) | 4 |
+| [Recursion](Topics/recursion/) | 5 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
