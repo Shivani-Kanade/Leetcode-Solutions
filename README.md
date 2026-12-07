@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 129 | 40 | 80 | 9 |
+| 130 | 41 | 80 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 23 days | 41 |
+| 5 days | 23 days | 42 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-22 | 2 |
 | 2026-11-23 | 3 |
 | 2026-11-24 | 4 |
 | 2026-11-25 | 4 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 2 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 2 |
+| 2026-12-07 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 63 | 49% |
+| Array | 63 | 48% |
 | Depth-First Search | 30 | 23% |
 | Binary Tree | 27 | 21% |
 | Tree | 27 | 21% |
 | Dynamic Programming | 25 | 19% |
-| Hash Table | 20 | 16% |
+| Hash Table | 21 | 16% |
 | Breadth-First Search | 19 | 15% |
+| Math | 19 | 15% |
 | Sorting | 19 | 15% |
-| Math | 18 | 14% |
-| String | 16 | 12% |
+| String | 17 | 13% |
 
 ## Topics
 
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 19 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 20 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 30 |
+| [Depth-First Search](Topics/depth-first-search/) | 31 |
 | [Design](Topics/design/) | 2 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 11 |
 | [Greedy](Topics/greedy/) | 12 |
-| [Hash Table](Topics/hash-table/) | 20 |
+| [Hash Table](Topics/hash-table/) | 21 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
@@ -91,7 +91,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 19 |
+| [Math](Topics/math/) | 20 |
 | [Matrix](Topics/matrix/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
@@ -110,11 +110,11 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 19 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 16 |
+| [String](Topics/string/) | 17 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 27 |
+| [Tree](Topics/tree/) | 28 |
 | [Two Pointers](Topics/two-pointers/) | 6 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
