@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-11-30T01:59:45.833Z",
+  "updatedAt": "2026-12-08T17:11:37.138Z",
   "problems": [
     {
       "frontendId": "209",
@@ -204,6 +204,26 @@
           "path": "1930-unique-length-3-palindromic-subsequences/1930-unique-length-3-palindromic-subsequences.java",
           "sha": "dd24dde2e55769c3a2ee5a96067a6fb99c4c8add",
           "lastSyncedAt": "2026-11-10T06:13:46.235Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "50e63ccc145ad2b0eb856565097af2806d82df73",
+          "lastSyncedAt": "2026-12-08T17:11:37.138Z"
         }
       ]
     },
