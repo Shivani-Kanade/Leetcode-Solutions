@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T10:46:12.712Z",
+  "updatedAt": "2026-12-08T17:11:37.138Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1144,6 +1144,26 @@
           "path": "2094-finding-3-digit-even-numbers/2094-finding-3-digit-even-numbers.java",
           "sha": "769c043109654877be7ebaea3e5f629c1a99fd09",
           "lastSyncedAt": "2026-11-09T06:52:35.256Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "50e63ccc145ad2b0eb856565097af2806d82df73",
+          "lastSyncedAt": "2026-12-08T17:11:37.138Z"
         }
       ]
     },
