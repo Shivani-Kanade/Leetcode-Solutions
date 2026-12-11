@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-27T07:20:47.150Z",
+  "updatedAt": "2026-12-11T07:07:05.450Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "1679-max-number-of-k-sum-pairs/1679-max-number-of-k-sum-pairs.java",
           "sha": "3885d9dff64f104b5d76630a170231dc5ca24cb7",
           "lastSyncedAt": "2026-11-10T05:55:15.669Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "3983-subsequence-after-one-replacement/",
+      "readmePath": "3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3983-subsequence-after-one-replacement.java",
+          "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
+          "sha": "d4ddf6f41283cf3fba4b8f679ce448f0d1f5d784",
+          "lastSyncedAt": "2026-12-11T07:07:05.450Z"
         }
       ]
     }
