@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 130 | 41 | 80 | 9 |
+| 132 | 41 | 82 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 23 days | 42 |
+| 1 days | 23 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 3 |
-| 2026-11-24 | 4 |
 | 2026-11-25 | 4 |
 | 2026-11-26 | 4 |
 | 2026-11-27 | 5 |
@@ -29,21 +27,23 @@ Contains topicwise list of solved problems.
 | 2026-12-05 | 1 |
 | 2026-12-06 | 2 |
 | 2026-12-07 | 1 |
+| 2026-12-08 | 1 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 63 | 48% |
+| Array | 64 | 48% |
 | Depth-First Search | 30 | 23% |
-| Binary Tree | 27 | 21% |
-| Tree | 27 | 21% |
+| Binary Tree | 27 | 20% |
+| Tree | 27 | 20% |
 | Dynamic Programming | 25 | 19% |
 | Hash Table | 21 | 16% |
-| Breadth-First Search | 19 | 15% |
-| Math | 19 | 15% |
-| Sorting | 19 | 15% |
-| String | 17 | 13% |
+| Breadth-First Search | 19 | 14% |
+| Math | 19 | 14% |
+| Sorting | 19 | 14% |
+| String | 18 | 14% |
 
 ## Topics
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 63 |
+| [Array](Topics/array/) | 64 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 13 |
+| [Prefix Sum](Topics/prefix-sum/) | 14 |
 | [Prim's Algorithm](Topics/prims-algorithm/) | 1 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
@@ -110,11 +110,11 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 19 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 17 |
+| [String](Topics/string/) | 18 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 28 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
