@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T14:27:10.347Z",
+  "updatedAt": "2026-12-11T07:07:05.450Z",
   "problems": [
     {
       "frontendId": "3",
@@ -344,6 +344,26 @@
           "path": "2744-find-maximum-number-of-string-pairs/2744-find-maximum-number-of-string-pairs.java",
           "sha": "bf324939807ed864bdd9728b66de4cf348844cf1",
           "lastSyncedAt": "2026-11-07T15:42:29.210Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "3983-subsequence-after-one-replacement/",
+      "readmePath": "3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3983-subsequence-after-one-replacement.java",
+          "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
+          "sha": "d4ddf6f41283cf3fba4b8f679ce448f0d1f5d784",
+          "lastSyncedAt": "2026-12-11T07:07:05.450Z"
         }
       ]
     }
