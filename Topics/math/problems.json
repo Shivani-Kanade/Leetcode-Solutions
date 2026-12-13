@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T14:20:02.700Z",
+  "updatedAt": "2026-12-13T14:26:10.505Z",
   "problems": [
     {
       "frontendId": "2",
@@ -264,6 +264,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "090238ba85d3b1fe1fe53d1d82ec63f6154b5e1b",
           "lastSyncedAt": "2026-12-13T14:20:02.700Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "415",
+      "title": "Add Strings",
+      "slug": "add-strings",
+      "problemName": "0415-add-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-strings/",
+      "folderPath": "0415-add-strings/",
+      "readmePath": "0415-add-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0415-add-strings.java",
+          "path": "0415-add-strings/0415-add-strings.java",
+          "sha": "bf0330848cef02b5ff2bcde5082a12b499f1121d",
+          "lastSyncedAt": "2026-12-13T14:26:10.505Z"
         }
       ]
     },
