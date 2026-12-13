@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 137 | 45 | 83 | 9 |
+| 138 | 46 | 83 | 9 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-08 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
-| 2026-12-13 | 4 |
+| 2026-12-13 | 5 |
 
 ## Top Tags
 
@@ -39,10 +39,10 @@ Contains topicwise list of solved problems.
 | Binary Tree | 27 | 20% |
 | Tree | 27 | 20% |
 | Dynamic Programming | 25 | 18% |
+| String | 23 | 17% |
+| Hash Table | 22 | 16% |
 | Math | 22 | 16% |
-| String | 22 | 16% |
-| Hash Table | 21 | 15% |
-| Sorting | 20 | 15% |
+| Sorting | 20 | 14% |
 | Breadth-First Search | 19 | 14% |
 
 ## Topics
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 11 |
 | [Greedy](Topics/greedy/) | 13 |
-| [Hash Table](Topics/hash-table/) | 21 |
+| [Hash Table](Topics/hash-table/) | 22 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
@@ -110,7 +110,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 20 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 22 |
+| [String](Topics/string/) | 23 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
