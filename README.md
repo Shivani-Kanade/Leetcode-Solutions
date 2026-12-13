@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 133 | 41 | 83 | 9 |
+| 134 | 42 | 83 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 23 days | 45 |
+| 3 days | 23 days | 46 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-26 | 4 |
 | 2026-11-27 | 5 |
 | 2026-11-28 | 4 |
 | 2026-11-29 | 7 |
@@ -29,13 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-12-08 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 65 | 49% |
-| Depth-First Search | 30 | 23% |
+| Depth-First Search | 30 | 22% |
 | Binary Tree | 27 | 20% |
 | Tree | 27 | 20% |
 | Dynamic Programming | 25 | 19% |
@@ -43,7 +43,7 @@ Contains topicwise list of solved problems.
 | Math | 20 | 15% |
 | Sorting | 20 | 15% |
 | Breadth-First Search | 19 | 14% |
-| String | 18 | 14% |
+| String | 19 | 14% |
 
 ## Topics
 
@@ -110,7 +110,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 20 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 18 |
+| [String](Topics/string/) | 19 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
