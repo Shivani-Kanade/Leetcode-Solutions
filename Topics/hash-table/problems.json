@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T14:13:27.599Z",
+  "updatedAt": "2026-12-13T14:13:55.242Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0389-find-the-difference.java",
           "path": "0389-find-the-difference/0389-find-the-difference.java",
           "sha": "0f28b160f2b70621d3ea255354c345ebc441788c",
-          "lastSyncedAt": "2026-12-13T14:13:27.599Z"
+          "lastSyncedAt": "2026-12-13T14:13:55.242Z"
         }
       ]
     },
