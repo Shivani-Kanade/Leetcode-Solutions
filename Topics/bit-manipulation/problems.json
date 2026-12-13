@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-30T02:04:48.742Z",
+  "updatedAt": "2026-12-13T14:13:27.599Z",
   "problems": [
     {
       "frontendId": "78",
@@ -144,6 +144,26 @@
           "path": "0342-power-of-four/0342-power-of-four.java",
           "sha": "2d5716f9eefc206b3406cc4bac6a61dbd47be042",
           "lastSyncedAt": "2026-11-29T09:20:14.014Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "0389-find-the-difference/",
+      "readmePath": "0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0389-find-the-difference.java",
+          "path": "0389-find-the-difference/0389-find-the-difference.java",
+          "sha": "0f28b160f2b70621d3ea255354c345ebc441788c",
+          "lastSyncedAt": "2026-12-13T14:13:27.599Z"
         }
       ]
     },
