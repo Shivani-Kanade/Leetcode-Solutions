@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T13:55:35.276Z",
+  "updatedAt": "2026-12-13T14:00:45.368Z",
   "problems": [
     {
       "frontendId": "2",
@@ -164,6 +164,26 @@
           "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.java",
           "sha": "5cda44333017bda69a52d11cd4796557d4e3a940",
           "lastSyncedAt": "2026-12-13T13:55:35.276Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "0171-excel-sheet-column-number/",
+      "readmePath": "0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0171-excel-sheet-column-number.java",
+          "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.java",
+          "sha": "6573c6075b4212297f65847954164a2756889e88",
+          "lastSyncedAt": "2026-12-13T14:00:45.368Z"
         }
       ]
     },
