@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T14:00:45.368Z",
+  "updatedAt": "2026-12-13T14:05:46.584Z",
   "problems": [
     {
       "frontendId": "3",
@@ -164,6 +164,26 @@
           "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.java",
           "sha": "6573c6075b4212297f65847954164a2756889e88",
           "lastSyncedAt": "2026-12-13T14:00:45.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "0205-isomorphic-strings/",
+      "readmePath": "0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0205-isomorphic-strings.java",
+          "path": "0205-isomorphic-strings/0205-isomorphic-strings.java",
+          "sha": "a30cb2c69da562c4e641b50717dd698ccb29a45f",
+          "lastSyncedAt": "2026-12-13T14:05:46.584Z"
         }
       ]
     },
