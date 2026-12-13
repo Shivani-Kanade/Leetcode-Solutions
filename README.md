@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 134 | 42 | 83 | 9 |
+| 135 | 43 | 83 | 9 |
 
 ## Activity
 
@@ -28,13 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-08 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
-| 2026-12-13 | 1 |
+| 2026-12-13 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 65 | 49% |
+| Array | 65 | 48% |
 | Depth-First Search | 30 | 22% |
 | Binary Tree | 27 | 20% |
 | Tree | 27 | 20% |
@@ -42,8 +42,8 @@ Contains topicwise list of solved problems.
 | Hash Table | 21 | 16% |
 | Math | 20 | 15% |
 | Sorting | 20 | 15% |
+| String | 20 | 15% |
 | Breadth-First Search | 19 | 14% |
-| String | 19 | 14% |
 
 ## Topics
 
@@ -110,11 +110,11 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 20 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 19 |
+| [String](Topics/string/) | 20 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 28 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
