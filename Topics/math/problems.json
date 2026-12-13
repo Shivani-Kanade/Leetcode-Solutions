@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T14:00:45.368Z",
+  "updatedAt": "2026-12-13T14:19:14.879Z",
   "problems": [
     {
       "frontendId": "2",
@@ -244,6 +244,26 @@
           "path": "0342-power-of-four/0342-power-of-four.java",
           "sha": "2d5716f9eefc206b3406cc4bac6a61dbd47be042",
           "lastSyncedAt": "2026-11-29T09:20:14.014Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0412-fizz-buzz.java",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.java",
+          "sha": "090238ba85d3b1fe1fe53d1d82ec63f6154b5e1b",
+          "lastSyncedAt": "2026-12-13T14:19:14.879Z"
         }
       ]
     },
