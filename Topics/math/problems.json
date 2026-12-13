@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T01:20:48.895Z",
+  "updatedAt": "2026-12-13T13:55:35.276Z",
   "problems": [
     {
       "frontendId": "2",
@@ -144,6 +144,26 @@
           "path": "0096-unique-binary-search-trees/0096-unique-binary-search-trees.java",
           "sha": "89b60f56783a77e0126869abafb6fd651d806c34",
           "lastSyncedAt": "2026-11-25T07:40:17.209Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "0168-excel-sheet-column-title/",
+      "readmePath": "0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0168-excel-sheet-column-title.java",
+          "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.java",
+          "sha": "5cda44333017bda69a52d11cd4796557d4e3a940",
+          "lastSyncedAt": "2026-12-13T13:55:35.276Z"
         }
       ]
     },
