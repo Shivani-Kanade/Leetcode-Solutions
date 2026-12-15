@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 142 | 50 | 83 | 9 |
+| 143 | 50 | 84 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 23 days | 46 |
+| 1 days | 23 days | 47 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-27 | 5 |
 | 2026-11-28 | 4 |
 | 2026-11-29 | 7 |
 | 2026-11-30 | 5 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 9 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 65 | 46% |
-| Depth-First Search | 30 | 21% |
+| Array | 66 | 46% |
+| Depth-First Search | 31 | 22% |
 | Binary Tree | 27 | 19% |
 | String | 27 | 19% |
 | Tree | 27 | 19% |
-| Dynamic Programming | 25 | 18% |
+| Dynamic Programming | 25 | 17% |
 | Math | 24 | 17% |
 | Hash Table | 23 | 16% |
 | Sorting | 21 | 15% |
-| Breadth-First Search | 19 | 13% |
+| Breadth-First Search | 20 | 14% |
 
 ## Topics
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 65 |
+| [Array](Topics/array/) | 66 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 20 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 21 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 31 |
+| [Depth-First Search](Topics/depth-first-search/) | 32 |
 | [Design](Topics/design/) | 2 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -92,7 +92,7 @@ Contains topicwise list of solved problems.
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 25 |
-| [Matrix](Topics/matrix/) | 5 |
+| [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
