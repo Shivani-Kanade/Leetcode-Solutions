@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-06T05:40:40.230Z",
+  "updatedAt": "2026-12-15T01:12:43.085Z",
   "problems": [
     {
       "frontendId": "94",
@@ -624,6 +624,26 @@
           "path": "1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph.java",
           "sha": "cebe39e513765ccb7508a1e0387948120aa04a39",
           "lastSyncedAt": "2026-12-01T05:07:17.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "1992-find-all-groups-of-farmland/",
+      "readmePath": "1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1992-find-all-groups-of-farmland.java",
+          "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
+          "sha": "8e7126384bb475452e806cfbdb3b537e923dcc09",
+          "lastSyncedAt": "2026-12-15T01:12:43.085Z"
         }
       ]
     }
