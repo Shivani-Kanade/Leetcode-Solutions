@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-03T12:27:59.121Z",
+  "updatedAt": "2026-12-15T01:12:43.085Z",
   "problems": [
     {
       "frontendId": "37",
@@ -104,6 +104,26 @@
           "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
           "sha": "201ae7d73fd04e4bf439e72c9aa4bb2b38299190",
           "lastSyncedAt": "2026-12-03T12:27:59.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "1992-find-all-groups-of-farmland/",
+      "readmePath": "1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1992-find-all-groups-of-farmland.java",
+          "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
+          "sha": "8e7126384bb475452e806cfbdb3b537e923dcc09",
+          "lastSyncedAt": "2026-12-15T01:12:43.085Z"
         }
       ]
     }
