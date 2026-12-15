@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T01:20:48.895Z",
+  "updatedAt": "2026-12-15T01:12:43.085Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "1814-count-nice-pairs-in-an-array/1814-count-nice-pairs-in-an-array.java",
           "sha": "bef0bcd89f7ec749070459fae88178dc6b8a5738",
           "lastSyncedAt": "2026-11-09T08:53:37.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "1992-find-all-groups-of-farmland/",
+      "readmePath": "1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1992-find-all-groups-of-farmland.java",
+          "path": "1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
+          "sha": "8e7126384bb475452e806cfbdb3b537e923dcc09",
+          "lastSyncedAt": "2026-12-15T01:12:43.085Z"
         }
       ]
     },
