@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 144 | 50 | 85 | 9 |
+| 145 | 51 | 85 | 9 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 1 |
 | 2026-12-13 | 9 |
 | 2026-12-15 | 1 |
-| 2026-12-16 | 1 |
+| 2026-12-16 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 67 | 47% |
-| Depth-First Search | 31 | 22% |
+| Array | 68 | 47% |
+| Depth-First Search | 31 | 21% |
 | Binary Tree | 27 | 19% |
+| Dynamic Programming | 27 | 19% |
 | String | 27 | 19% |
 | Tree | 27 | 19% |
-| Dynamic Programming | 26 | 18% |
 | Math | 24 | 17% |
 | Hash Table | 23 | 16% |
-| Sorting | 21 | 15% |
+| Sorting | 21 | 14% |
 | Breadth-First Search | 20 | 14% |
 
 ## Topics
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 67 |
+| [Array](Topics/array/) | 68 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 27 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 28 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
