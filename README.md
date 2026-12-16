@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 143 | 50 | 84 | 9 |
+| 144 | 50 | 85 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 23 days | 47 |
+| 2 days | 23 days | 48 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-28 | 4 |
 | 2026-11-29 | 7 |
 | 2026-11-30 | 5 |
 | 2026-12-01 | 2 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 1 |
 | 2026-12-13 | 9 |
 | 2026-12-15 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 66 | 46% |
+| Array | 67 | 47% |
 | Depth-First Search | 31 | 22% |
 | Binary Tree | 27 | 19% |
 | String | 27 | 19% |
 | Tree | 27 | 19% |
-| Dynamic Programming | 25 | 17% |
+| Dynamic Programming | 26 | 18% |
 | Math | 24 | 17% |
 | Hash Table | 23 | 16% |
 | Sorting | 21 | 15% |
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 66 |
+| [Array](Topics/array/) | 67 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 27 |
 | [Enumeration](Topics/enumeration/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
