@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 145 | 51 | 85 | 9 |
+| 148 | 52 | 87 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 23 days | 48 |
+| 3 days | 23 days | 49 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 7 |
 | 2026-11-30 | 5 |
 | 2026-12-01 | 2 |
 | 2026-12-03 | 5 |
@@ -28,19 +27,20 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 1 |
 | 2026-12-13 | 9 |
 | 2026-12-15 | 1 |
-| 2026-12-16 | 2 |
+| 2026-12-16 | 3 |
+| 2026-12-17 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 68 | 47% |
+| Array | 70 | 47% |
 | Depth-First Search | 31 | 21% |
-| Binary Tree | 27 | 19% |
-| Dynamic Programming | 27 | 19% |
-| String | 27 | 19% |
-| Tree | 27 | 19% |
-| Math | 24 | 17% |
+| Dynamic Programming | 28 | 19% |
+| String | 28 | 19% |
+| Binary Tree | 27 | 18% |
+| Tree | 27 | 18% |
+| Math | 24 | 16% |
 | Hash Table | 23 | 16% |
 | Sorting | 21 | 14% |
 | Breadth-First Search | 20 | 14% |
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 68 |
+| [Array](Topics/array/) | 70 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
@@ -74,8 +74,8 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 28 |
-| [Enumeration](Topics/enumeration/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 29 |
+| [Enumeration](Topics/enumeration/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 11 |
@@ -110,7 +110,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 27 |
+| [String](Topics/string/) | 28 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
