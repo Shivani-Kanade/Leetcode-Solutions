@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T14:26:46.724Z",
+  "updatedAt": "2026-12-17T01:28:24.274Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "ad4383245a3af6046248f7452c1a62b6aecd19ea",
           "lastSyncedAt": "2026-11-24T10:26:37.617Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "problemName": "0006-zigzag-conversion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+      "folderPath": "0006-zigzag-conversion/",
+      "readmePath": "0006-zigzag-conversion/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0006-zigzag-conversion.java",
+          "path": "0006-zigzag-conversion/0006-zigzag-conversion.java",
+          "sha": "47be902906d8d48784dda775dba2fcca62a341a7",
+          "lastSyncedAt": "2026-12-17T01:28:24.274Z"
         }
       ]
     },
