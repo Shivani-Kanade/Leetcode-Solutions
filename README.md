@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 148 | 52 | 87 | 9 |
+| 149 | 52 | 87 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 23 days | 49 |
+| 4 days | 23 days | 50 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-30 | 5 |
 | 2026-12-01 | 2 |
 | 2026-12-03 | 5 |
 | 2026-12-04 | 2 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 1 |
 | 2026-12-16 | 3 |
 | 2026-12-17 | 2 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 70 | 47% |
+| Array | 71 | 48% |
 | Depth-First Search | 31 | 21% |
-| Dynamic Programming | 28 | 19% |
+| Dynamic Programming | 29 | 19% |
 | String | 28 | 19% |
 | Binary Tree | 27 | 18% |
 | Tree | 27 | 18% |
 | Math | 24 | 16% |
-| Hash Table | 23 | 16% |
+| Hash Table | 23 | 15% |
 | Sorting | 21 | 14% |
-| Breadth-First Search | 20 | 14% |
+| Breadth-First Search | 20 | 13% |
 
 ## Topics
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 70 |
+| [Array](Topics/array/) | 71 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 29 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 30 |
 | [Enumeration](Topics/enumeration/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
@@ -86,6 +86,7 @@ Contains topicwise list of solved problems.
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
 | [Kruskal's Algorithm](Topics/kruskals-algorithm/) | 1 |
+| [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 4 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
@@ -98,7 +99,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 14 |
+| [Prefix Sum](Topics/prefix-sum/) | 15 |
 | [Prim's Algorithm](Topics/prims-algorithm/) | 1 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
