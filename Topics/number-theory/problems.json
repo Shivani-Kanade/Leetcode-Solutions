@@ -5,8 +5,28 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-11-24T07:09:36.130Z",
+  "updatedAt": "2026-12-19T01:41:47.142Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "0258-add-digits/0258-add-digits.java",
+          "sha": "aea9455a3db2c56581b20be6788ca0106437d571",
+          "lastSyncedAt": "2026-12-19T01:41:47.142Z"
+        }
+      ]
+    },
     {
       "frontendId": "2807",
       "title": "Insert Greatest Common Divisors in Linked List",
