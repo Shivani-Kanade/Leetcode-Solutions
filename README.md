@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 151 | 53 | 88 | 10 |
+| 152 | 54 | 88 | 10 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 3 |
 | 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
-| 2026-12-19 | 2 |
+| 2026-12-19 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 72 | 48% |
-| Depth-First Search | 32 | 21% |
+| Array | 72 | 47% |
+| Depth-First Search | 33 | 22% |
+| Binary Tree | 29 | 19% |
 | Dynamic Programming | 29 | 19% |
 | String | 29 | 19% |
-| Binary Tree | 28 | 19% |
-| Tree | 28 | 19% |
+| Tree | 29 | 19% |
 | Math | 24 | 16% |
 | Hash Table | 23 | 15% |
-| Breadth-First Search | 21 | 14% |
+| Breadth-First Search | 22 | 14% |
 | Sorting | 21 | 14% |
 
 ## Topics
@@ -56,11 +56,11 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
-| [Binary Tree](Topics/binary-tree/) | 28 |
+| [Binary Tree](Topics/binary-tree/) | 29 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 22 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 23 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 33 |
+| [Depth-First Search](Topics/depth-first-search/) | 34 |
 | [Design](Topics/design/) | 2 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -115,7 +115,7 @@ Contains topicwise list of solved problems.
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 29 |
+| [Tree](Topics/tree/) | 30 |
 | [Two Pointers](Topics/two-pointers/) | 10 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
