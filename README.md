@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 153 | 55 | 88 | 10 |
+| 154 | 56 | 88 | 10 |
 
 ## Activity
 
@@ -28,14 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 3 |
 | 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
-| 2026-12-19 | 4 |
+| 2026-12-19 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 72 | 47% |
-| Depth-First Search | 33 | 22% |
+| Depth-First Search | 33 | 21% |
 | Binary Tree | 29 | 19% |
 | Dynamic Programming | 29 | 19% |
 | String | 29 | 19% |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Database](Topics/database/) | 2 |
+| [Database](Topics/database/) | 3 |
 | [Depth-First Search](Topics/depth-first-search/) | 34 |
 | [Design](Topics/design/) | 2 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
