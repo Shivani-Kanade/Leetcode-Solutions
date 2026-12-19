@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-15T01:12:43.085Z",
+  "updatedAt": "2026-12-19T01:22:06.753Z",
   "problems": [
     {
       "frontendId": "100",
@@ -104,6 +104,26 @@
           "path": "0112-path-sum/0112-path-sum.java",
           "sha": "48ff3fe52ae2eb0b178fb521922ac5122b404670",
           "lastSyncedAt": "2026-12-06T05:40:40.230Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "117",
+      "title": "Populating Next Right Pointers in Each Node II",
+      "slug": "populating-next-right-pointers-in-each-node-ii",
+      "problemName": "0117-populating-next-right-pointers-in-each-node-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/",
+      "folderPath": "0117-populating-next-right-pointers-in-each-node-ii/",
+      "readmePath": "0117-populating-next-right-pointers-in-each-node-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0117-populating-next-right-pointers-in-each-node-ii.java",
+          "path": "0117-populating-next-right-pointers-in-each-node-ii/0117-populating-next-right-pointers-in-each-node-ii.java",
+          "sha": "fbee02942a842499de414a44cb41797da2971bcb",
+          "lastSyncedAt": "2026-12-19T01:22:06.753Z"
         }
       ]
     },
