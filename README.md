@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 156 | 58 | 88 | 10 |
+| 157 | 59 | 88 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 3 |
 | 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
-| 2026-12-19 | 7 |
+| 2026-12-19 | 8 |
 
 ## Top Tags
 
@@ -36,11 +36,11 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 72 | 46% |
 | Depth-First Search | 33 | 21% |
-| Binary Tree | 29 | 19% |
-| Dynamic Programming | 29 | 19% |
-| String | 29 | 19% |
-| Tree | 29 | 19% |
-| Math | 24 | 15% |
+| Binary Tree | 29 | 18% |
+| Dynamic Programming | 29 | 18% |
+| String | 29 | 18% |
+| Tree | 29 | 18% |
+| Math | 25 | 16% |
 | Hash Table | 23 | 15% |
 | Breadth-First Search | 22 | 14% |
 | Sorting | 21 | 13% |
@@ -92,13 +92,13 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 25 |
+| [Math](Topics/math/) | 26 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
-| [Number Theory](Topics/number-theory/) | 2 |
+| [Number Theory](Topics/number-theory/) | 3 |
 | [Prefix Sum](Topics/prefix-sum/) | 15 |
 | [Prim's Algorithm](Topics/prims-algorithm/) | 1 |
 | [Queue](Topics/queue/) | 3 |
@@ -107,7 +107,7 @@ Contains topicwise list of solved problems.
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 5 |
