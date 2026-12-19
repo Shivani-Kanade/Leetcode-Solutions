@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-11-25T07:40:17.209Z",
+  "updatedAt": "2026-12-19T01:22:06.753Z",
   "problems": [
     {
       "frontendId": "94",
@@ -244,6 +244,26 @@
           "path": "0114-flatten-binary-tree-to-linked-list/0114-flatten-binary-tree-to-linked-list.java",
           "sha": "eabeeb3204acf734a5e85c6163ae94accf83d6e4",
           "lastSyncedAt": "2026-11-04T12:09:42.263Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "117",
+      "title": "Populating Next Right Pointers in Each Node II",
+      "slug": "populating-next-right-pointers-in-each-node-ii",
+      "problemName": "0117-populating-next-right-pointers-in-each-node-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/",
+      "folderPath": "0117-populating-next-right-pointers-in-each-node-ii/",
+      "readmePath": "0117-populating-next-right-pointers-in-each-node-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0117-populating-next-right-pointers-in-each-node-ii.java",
+          "path": "0117-populating-next-right-pointers-in-each-node-ii/0117-populating-next-right-pointers-in-each-node-ii.java",
+          "sha": "fbee02942a842499de414a44cb41797da2971bcb",
+          "lastSyncedAt": "2026-12-19T01:22:06.753Z"
         }
       ]
     },
