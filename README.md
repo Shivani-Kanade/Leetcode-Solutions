@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 157 | 59 | 88 | 10 |
+| 158 | 60 | 88 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 3 |
 | 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
-| 2026-12-19 | 8 |
+| 2026-12-19 | 9 |
 
 ## Top Tags
 
@@ -54,7 +54,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 72 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
-| [Binary Search](Topics/binary-search/) | 7 |
+| [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 29 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
@@ -82,6 +82,7 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Table](Topics/hash-table/) | 23 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
+| [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
