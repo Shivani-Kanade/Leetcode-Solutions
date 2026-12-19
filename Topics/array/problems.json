@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T15:22:18.295Z",
+  "updatedAt": "2026-12-19T01:04:50.626Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1144,6 +1144,26 @@
           "path": "1814-count-nice-pairs-in-an-array/1814-count-nice-pairs-in-an-array.java",
           "sha": "bef0bcd89f7ec749070459fae88178dc6b8a5738",
           "lastSyncedAt": "2026-11-09T08:53:37.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.java",
+          "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
+          "sha": "477190c1d5de2b413b87c08c73bbccd297fd882b",
+          "lastSyncedAt": "2026-12-19T01:04:50.626Z"
         }
       ]
     },
