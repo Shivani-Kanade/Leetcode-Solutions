@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 155 | 57 | 88 | 10 |
+| 156 | 58 | 88 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 3 |
 | 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
-| 2026-12-19 | 6 |
+| 2026-12-19 | 7 |
 
 ## Top Tags
 
@@ -43,7 +43,7 @@ Contains topicwise list of solved problems.
 | Math | 24 | 15% |
 | Hash Table | 23 | 15% |
 | Breadth-First Search | 22 | 14% |
-| Sorting | 21 | 14% |
+| Sorting | 21 | 13% |
 
 ## Topics
 
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Database](Topics/database/) | 4 |
+| [Database](Topics/database/) | 5 |
 | [Depth-First Search](Topics/depth-first-search/) | 34 |
 | [Design](Topics/design/) | 2 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
