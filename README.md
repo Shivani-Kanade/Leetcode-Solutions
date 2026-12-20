@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 158 | 60 | 88 | 10 |
+| 159 | 60 | 89 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 23 days | 51 |
+| 6 days | 23 days | 52 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-03 | 5 |
 | 2026-12-04 | 2 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 2 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 9 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 72 | 46% |
+| Array | 73 | 46% |
 | Depth-First Search | 33 | 21% |
 | Binary Tree | 29 | 18% |
 | Dynamic Programming | 29 | 18% |
 | String | 29 | 18% |
 | Tree | 29 | 18% |
 | Math | 25 | 16% |
-| Hash Table | 23 | 15% |
+| Hash Table | 23 | 14% |
 | Breadth-First Search | 22 | 14% |
 | Sorting | 21 | 13% |
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 72 |
+| [Array](Topics/array/) | 73 |
 | [Backtracking](Topics/backtracking/) | 7 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Number Theory](Topics/number-theory/) | 3 |
 | [Prefix Sum](Topics/prefix-sum/) | 15 |
 | [Prim's Algorithm](Topics/prims-algorithm/) | 1 |
@@ -111,7 +111,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
-| [Stack](Topics/stack/) | 5 |
+| [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 29 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
