@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T14:13:55.242Z",
+  "updatedAt": "2026-12-20T15:16:32.525Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
           "sha": "f2cc206b7fa2028830448cf1bffe4b487307fb06",
           "lastSyncedAt": "2026-11-10T09:55:02.426Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "0383-ransom-note/",
+      "readmePath": "0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0383-ransom-note.java",
+          "path": "0383-ransom-note/0383-ransom-note.java",
+          "sha": "0569b96b51c714dc86fef8cb2c904d303fd1efb5",
+          "lastSyncedAt": "2026-12-20T15:16:32.525Z"
         }
       ]
     },
