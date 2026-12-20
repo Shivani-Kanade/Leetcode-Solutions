@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 161 | 61 | 90 | 10 |
+| 162 | 62 | 90 | 10 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 9 |
-| 2026-12-20 | 3 |
+| 2026-12-20 | 4 |
 
 ## Top Tags
 
@@ -36,12 +36,12 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 73 | 45% |
 | Depth-First Search | 34 | 21% |
+| String | 31 | 19% |
 | Binary Tree | 30 | 19% |
-| String | 30 | 19% |
 | Tree | 30 | 19% |
 | Dynamic Programming | 29 | 18% |
-| Math | 25 | 16% |
-| Hash Table | 23 | 14% |
+| Math | 25 | 15% |
+| Hash Table | 24 | 15% |
 | Breadth-First Search | 22 | 14% |
 | Sorting | 21 | 13% |
 
@@ -64,7 +64,7 @@ Contains topicwise list of solved problems.
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
-| [Counting](Topics/counting/) | 4 |
+| [Counting](Topics/counting/) | 5 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 5 |
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 11 |
 | [Greedy](Topics/greedy/) | 13 |
-| [Hash Table](Topics/hash-table/) | 23 |
+| [Hash Table](Topics/hash-table/) | 24 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -112,7 +112,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 30 |
+| [String](Topics/string/) | 31 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
