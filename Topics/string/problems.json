@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T01:04:50.626Z",
+  "updatedAt": "2026-12-20T15:06:56.980Z",
   "problems": [
     {
       "frontendId": "3",
@@ -224,6 +224,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.java",
           "sha": "22c064cc64ddbc94caefa63f9b88de1b716c674d",
           "lastSyncedAt": "2026-11-07T16:14:52.216Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "257",
+      "title": "Binary Tree Paths",
+      "slug": "binary-tree-paths",
+      "problemName": "0257-binary-tree-paths",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-paths/",
+      "folderPath": "0257-binary-tree-paths/",
+      "readmePath": "0257-binary-tree-paths/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0257-binary-tree-paths.java",
+          "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
+          "sha": "e7ef0d6864a23ed05db8620b2853067bcea9de02",
+          "lastSyncedAt": "2026-12-20T15:06:56.980Z"
         }
       ]
     },
