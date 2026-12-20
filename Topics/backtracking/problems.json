@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-11-29T09:58:48.510Z",
+  "updatedAt": "2026-12-20T15:06:56.980Z",
   "problems": [
     {
       "frontendId": "37",
@@ -124,6 +124,26 @@
           "path": "0113-path-sum-ii/0113-path-sum-ii.java",
           "sha": "ba398a3a53b8bbb892ba8770881c301e5b68b56b",
           "lastSyncedAt": "2026-11-01T09:32:35.894Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "257",
+      "title": "Binary Tree Paths",
+      "slug": "binary-tree-paths",
+      "problemName": "0257-binary-tree-paths",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-paths/",
+      "folderPath": "0257-binary-tree-paths/",
+      "readmePath": "0257-binary-tree-paths/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0257-binary-tree-paths.java",
+          "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
+          "sha": "e7ef0d6864a23ed05db8620b2853067bcea9de02",
+          "lastSyncedAt": "2026-12-20T15:06:56.980Z"
         }
       ]
     },
