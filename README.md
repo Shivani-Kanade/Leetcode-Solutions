@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 165 | 64 | 90 | 11 |
+| 166 | 65 | 90 | 11 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 9 |
 | 2026-12-20 | 4 |
-| 2026-12-21 | 3 |
+| 2026-12-21 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 73 | 44% |
-| Depth-First Search | 34 | 21% |
-| String | 34 | 21% |
+| String | 35 | 21% |
+| Depth-First Search | 34 | 20% |
 | Dynamic Programming | 31 | 19% |
 | Binary Tree | 30 | 18% |
 | Tree | 30 | 18% |
+| Hash Table | 25 | 15% |
 | Math | 25 | 15% |
-| Hash Table | 24 | 15% |
 | Breadth-First Search | 22 | 13% |
 | Sorting | 21 | 13% |
 
@@ -79,8 +79,8 @@ Contains topicwise list of solved problems.
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 11 |
-| [Greedy](Topics/greedy/) | 13 |
-| [Hash Table](Topics/hash-table/) | 24 |
+| [Greedy](Topics/greedy/) | 14 |
+| [Hash Table](Topics/hash-table/) | 25 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -112,7 +112,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 34 |
+| [String](Topics/string/) | 35 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
