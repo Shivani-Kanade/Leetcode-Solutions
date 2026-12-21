@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 163 | 62 | 90 | 11 |
+| 164 | 63 | 90 | 11 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 9 |
 | 2026-12-20 | 4 |
-| 2026-12-21 | 1 |
+| 2026-12-21 | 2 |
 
 ## Top Tags
 
@@ -36,7 +36,7 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 73 | 45% |
 | Depth-First Search | 34 | 21% |
-| String | 32 | 20% |
+| String | 33 | 20% |
 | Binary Tree | 30 | 18% |
 | Dynamic Programming | 30 | 18% |
 | Tree | 30 | 18% |
@@ -112,11 +112,11 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 32 |
+| [String](Topics/string/) | 33 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 31 |
-| [Two Pointers](Topics/two-pointers/) | 10 |
+| [Two Pointers](Topics/two-pointers/) | 11 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
