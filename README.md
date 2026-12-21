@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 164 | 63 | 90 | 11 |
+| 165 | 64 | 90 | 11 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 9 |
 | 2026-12-20 | 4 |
-| 2026-12-21 | 2 |
+| 2026-12-21 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 73 | 45% |
+| Array | 73 | 44% |
 | Depth-First Search | 34 | 21% |
-| String | 33 | 20% |
+| String | 34 | 21% |
+| Dynamic Programming | 31 | 19% |
 | Binary Tree | 30 | 18% |
-| Dynamic Programming | 30 | 18% |
 | Tree | 30 | 18% |
 | Math | 25 | 15% |
 | Hash Table | 24 | 15% |
@@ -74,7 +74,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 31 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 32 |
 | [Enumeration](Topics/enumeration/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
@@ -112,11 +112,11 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 10 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 33 |
+| [String](Topics/string/) | 34 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 31 |
-| [Two Pointers](Topics/two-pointers/) | 11 |
+| [Two Pointers](Topics/two-pointers/) | 12 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
