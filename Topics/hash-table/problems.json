@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-20T15:23:39.350Z",
+  "updatedAt": "2026-12-21T06:29:18.297Z",
   "problems": [
     {
       "frontendId": "1",
@@ -244,6 +244,26 @@
           "path": "0389-find-the-difference/0389-find-the-difference.java",
           "sha": "0f28b160f2b70621d3ea255354c345ebc441788c",
           "lastSyncedAt": "2026-12-13T14:13:55.242Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "0409-longest-palindrome/",
+      "readmePath": "0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0409-longest-palindrome.java",
+          "path": "0409-longest-palindrome/0409-longest-palindrome.java",
+          "sha": "0995a637c88095fd25940fbbc549f5a324e43f9d",
+          "lastSyncedAt": "2026-12-21T06:29:18.297Z"
         }
       ]
     },
