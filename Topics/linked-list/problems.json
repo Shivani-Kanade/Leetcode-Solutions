@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-20T09:23:29.605Z",
+  "updatedAt": "2026-12-22T15:14:26.003Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "15fcb8ca1c1918048c5688f9ed5ae42438d97173",
           "lastSyncedAt": "2026-11-10T05:42:06.520Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0705-design-hashset.java",
+          "path": "0705-design-hashset/0705-design-hashset.java",
+          "sha": "4e2fe56608c46cb3171996b87809b2d910102657",
+          "lastSyncedAt": "2026-12-22T15:14:26.003Z"
         }
       ]
     },
