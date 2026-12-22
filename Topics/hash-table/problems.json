@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T01:33:49.388Z",
+  "updatedAt": "2026-12-22T15:14:26.003Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "f566d5268558b62f1d1b51b8aacf92c3434ac38a",
           "lastSyncedAt": "2026-11-14T06:20:01.400Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "705",
+      "title": "Design HashSet",
+      "slug": "design-hashset",
+      "problemName": "0705-design-hashset",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/design-hashset/",
+      "folderPath": "0705-design-hashset/",
+      "readmePath": "0705-design-hashset/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0705-design-hashset.java",
+          "path": "0705-design-hashset/0705-design-hashset.java",
+          "sha": "4e2fe56608c46cb3171996b87809b2d910102657",
+          "lastSyncedAt": "2026-12-22T15:14:26.003Z"
         }
       ]
     },
