@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-22T01:31:19.932Z",
+  "updatedAt": "2026-12-22T15:38:22.852Z",
   "problems": [
     {
       "frontendId": "56",
@@ -24,6 +24,26 @@
           "path": "0056-merge-intervals/0056-merge-intervals.java",
           "sha": "f64ce9bdf02f6dc7f899a73f23ebeed81a3c5aaa",
           "lastSyncedAt": "2026-11-27T15:55:37.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "147",
+      "title": "Insertion Sort List",
+      "slug": "insertion-sort-list",
+      "problemName": "0147-insertion-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insertion-sort-list/",
+      "folderPath": "0147-insertion-sort-list/",
+      "readmePath": "0147-insertion-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0147-insertion-sort-list.java",
+          "path": "0147-insertion-sort-list/0147-insertion-sort-list.java",
+          "sha": "d43f9d006003accad8273534cacc95ef7d989ed8",
+          "lastSyncedAt": "2026-12-22T15:38:22.852Z"
         }
       ]
     },
