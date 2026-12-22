@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 168 | 67 | 90 | 11 |
+| 169 | 68 | 90 | 11 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 9 |
 | 2026-12-20 | 4 |
 | 2026-12-21 | 4 |
-| 2026-12-22 | 2 |
+| 2026-12-22 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 73 | 43% |
+| Array | 74 | 44% |
 | String | 37 | 22% |
 | Depth-First Search | 34 | 20% |
 | Dynamic Programming | 31 | 18% |
 | Binary Tree | 30 | 18% |
 | Tree | 30 | 18% |
-| Hash Table | 27 | 16% |
+| Hash Table | 28 | 17% |
 | Math | 25 | 15% |
 | Breadth-First Search | 22 | 13% |
 | Sorting | 22 | 13% |
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 73 |
+| [Array](Topics/array/) | 74 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
@@ -69,7 +69,7 @@ Contains topicwise list of solved problems.
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 5 |
 | [Depth-First Search](Topics/depth-first-search/) | 35 |
-| [Design](Topics/design/) | 2 |
+| [Design](Topics/design/) | 3 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
@@ -80,7 +80,8 @@ Contains topicwise list of solved problems.
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
 | [Graph Theory](Topics/graph/) | 11 |
 | [Greedy](Topics/greedy/) | 15 |
-| [Hash Table](Topics/hash-table/) | 27 |
+| [Hash Function](Topics/hash-function/) | 1 |
+| [Hash Table](Topics/hash-table/) | 28 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -88,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
 | [Kruskal's Algorithm](Topics/kruskals-algorithm/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 6 |
+| [Linked List](Topics/linked-list/) | 7 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
