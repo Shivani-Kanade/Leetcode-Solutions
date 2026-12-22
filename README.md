@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 170 | 68 | 91 | 11 |
+| 171 | 68 | 92 | 11 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 9 |
 | 2026-12-20 | 4 |
 | 2026-12-21 | 4 |
-| 2026-12-22 | 4 |
+| 2026-12-22 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 74 | 44% |
+| Array | 74 | 43% |
 | String | 37 | 22% |
 | Depth-First Search | 34 | 20% |
+| Binary Tree | 31 | 18% |
 | Dynamic Programming | 31 | 18% |
-| Binary Tree | 30 | 18% |
-| Tree | 30 | 18% |
+| Tree | 31 | 18% |
 | Hash Table | 28 | 16% |
 | Math | 25 | 15% |
 | Breadth-First Search | 22 | 13% |
@@ -55,8 +55,8 @@ Contains topicwise list of solved problems.
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
-| [Binary Search Tree](Topics/binary-search-tree/) | 11 |
-| [Binary Tree](Topics/binary-tree/) | 30 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 12 |
+| [Binary Tree](Topics/binary-tree/) | 31 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
@@ -72,7 +72,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 4 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 32 |
 | [Enumeration](Topics/enumeration/) | 3 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
 | [Kruskal's Algorithm](Topics/kruskals-algorithm/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 9 |
+| [Linked List](Topics/linked-list/) | 10 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
@@ -117,7 +117,7 @@ Contains topicwise list of solved problems.
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
-| [Tree](Topics/tree/) | 31 |
+| [Tree](Topics/tree/) | 32 |
 | [Two Pointers](Topics/two-pointers/) | 13 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
