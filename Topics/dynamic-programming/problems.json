@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T06:23:46.273Z",
+  "updatedAt": "2026-12-23T02:36:22.558Z",
   "problems": [
     {
       "frontendId": "5",
@@ -604,6 +604,26 @@
           "path": "2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.java",
           "sha": "1bfe0c186c10d58bfe82ca3cba99bdd2a063f0d3",
           "lastSyncedAt": "2026-12-21T00:47:16.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "2262-total-appeal-of-a-string/",
+      "readmePath": "2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2262-total-appeal-of-a-string.java",
+          "path": "2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.java",
+          "sha": "26e0fd4aa55ff51be8dde8670096304f73e80730",
+          "lastSyncedAt": "2026-12-23T02:36:22.558Z"
         }
       ]
     },
