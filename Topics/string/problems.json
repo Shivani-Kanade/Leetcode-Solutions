@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T01:33:49.388Z",
+  "updatedAt": "2026-12-23T02:36:22.558Z",
   "problems": [
     {
       "frontendId": "3",
@@ -644,6 +644,26 @@
           "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
           "sha": "bb50587d3147ee5be2a36d2bacb69d13d9068a72",
           "lastSyncedAt": "2026-11-22T10:35:27.672Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "2262-total-appeal-of-a-string/",
+      "readmePath": "2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2262-total-appeal-of-a-string.java",
+          "path": "2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.java",
+          "sha": "26e0fd4aa55ff51be8dde8670096304f73e80730",
+          "lastSyncedAt": "2026-12-23T02:36:22.558Z"
         }
       ]
     },
