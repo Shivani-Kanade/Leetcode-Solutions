@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T15:20:59.681Z",
+  "updatedAt": "2026-12-23T02:36:22.558Z",
   "problems": [
     {
       "frontendId": "1",
@@ -504,6 +504,26 @@
           "path": "2094-finding-3-digit-even-numbers/2094-finding-3-digit-even-numbers.java",
           "sha": "769c043109654877be7ebaea3e5f629c1a99fd09",
           "lastSyncedAt": "2026-11-09T06:52:35.256Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "2262-total-appeal-of-a-string/",
+      "readmePath": "2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2262-total-appeal-of-a-string.java",
+          "path": "2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.java",
+          "sha": "26e0fd4aa55ff51be8dde8670096304f73e80730",
+          "lastSyncedAt": "2026-12-23T02:36:22.558Z"
         }
       ]
     },
