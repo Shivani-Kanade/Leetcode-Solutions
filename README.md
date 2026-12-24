@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 176 | 68 | 94 | 14 |
+| 177 | 68 | 94 | 15 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 4 |
 | 2026-12-22 | 6 |
 | 2026-12-23 | 1 |
-| 2026-12-24 | 3 |
+| 2026-12-24 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 74 | 42% |
-| String | 38 | 22% |
+| String | 39 | 22% |
 | Depth-First Search | 34 | 19% |
-| Dynamic Programming | 32 | 18% |
+| Dynamic Programming | 33 | 19% |
 | Binary Tree | 31 | 18% |
 | Tree | 31 | 18% |
 | Hash Table | 29 | 16% |
 | Math | 26 | 15% |
 | Sorting | 23 | 13% |
-| Breadth-First Search | 22 | 13% |
+| Breadth-First Search | 22 | 12% |
 
 ## Topics
 
@@ -60,6 +60,7 @@ Contains topicwise list of solved problems.
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 23 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
@@ -75,7 +76,7 @@ Contains topicwise list of solved problems.
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 9 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 33 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 34 |
 | [Enumeration](Topics/enumeration/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
@@ -114,8 +115,8 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 11 |
 | [Sorting](Topics/sorting/) | 23 |
-| [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 38 |
+| [Stack](Topics/stack/) | 7 |
+| [String](Topics/string/) | 39 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
