@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 174 | 68 | 94 | 12 |
+| 175 | 68 | 94 | 13 |
 
 ## Activity
 
@@ -28,15 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 4 |
 | 2026-12-22 | 6 |
 | 2026-12-23 | 1 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 74 | 43% |
+| Array | 74 | 42% |
 | String | 38 | 22% |
-| Depth-First Search | 34 | 20% |
+| Depth-First Search | 34 | 19% |
 | Dynamic Programming | 32 | 18% |
 | Binary Tree | 31 | 18% |
 | Tree | 31 | 18% |
@@ -73,7 +73,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 4 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 9 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 33 |
 | [Enumeration](Topics/enumeration/) | 3 |
@@ -83,14 +83,14 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 15 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 30 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 11 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 12 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 3 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
 | [Kruskal's Algorithm](Topics/kruskals-algorithm/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 11 |
+| [Linked List](Topics/linked-list/) | 12 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
@@ -98,6 +98,7 @@ Contains topicwise list of solved problems.
 | [Math](Topics/math/) | 27 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
+| [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
@@ -118,6 +119,7 @@ Contains topicwise list of solved problems.
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
+| [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 32 |
 | [Two Pointers](Topics/two-pointers/) | 13 |
 | [Union-Find](Topics/union-find/) | 7 |
