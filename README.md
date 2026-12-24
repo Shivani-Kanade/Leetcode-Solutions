@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 173 | 68 | 93 | 12 |
+| 174 | 68 | 94 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 23 days | 55 |
+| 10 days | 23 days | 56 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 4 |
 | 2026-12-22 | 6 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
@@ -41,7 +41,7 @@ Contains topicwise list of solved problems.
 | Binary Tree | 31 | 18% |
 | Tree | 31 | 18% |
 | Hash Table | 29 | 17% |
-| Math | 25 | 14% |
+| Math | 26 | 15% |
 | Sorting | 23 | 13% |
 | Breadth-First Search | 22 | 13% |
 
@@ -60,6 +60,7 @@ Contains topicwise list of solved problems.
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 23 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
@@ -94,7 +95,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 26 |
+| [Math](Topics/math/) | 27 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
