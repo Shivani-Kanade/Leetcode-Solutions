@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T02:36:22.558Z",
+  "updatedAt": "2026-12-24T01:47:25.281Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "0013-roman-to-integer/0013-roman-to-integer.java",
           "sha": "e28640e565570cf0dcc2122b4598e99b676a5168",
           "lastSyncedAt": "2026-12-07T14:27:10.347Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "32",
+      "title": "Longest Valid Parentheses",
+      "slug": "longest-valid-parentheses",
+      "problemName": "0032-longest-valid-parentheses",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-valid-parentheses/",
+      "folderPath": "0032-longest-valid-parentheses/",
+      "readmePath": "0032-longest-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0032-longest-valid-parentheses.java",
+          "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.java",
+          "sha": "d5dd88e7680c47e311c401dc28b6b33e71100239",
+          "lastSyncedAt": "2026-12-24T01:47:25.281Z"
         }
       ]
     },
