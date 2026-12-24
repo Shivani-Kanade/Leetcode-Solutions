@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 175 | 68 | 94 | 13 |
+| 176 | 68 | 94 | 14 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 4 |
 | 2026-12-22 | 6 |
 | 2026-12-23 | 1 |
-| 2026-12-24 | 2 |
+| 2026-12-24 | 3 |
 
 ## Top Tags
 
@@ -40,7 +40,7 @@ Contains topicwise list of solved problems.
 | Dynamic Programming | 32 | 18% |
 | Binary Tree | 31 | 18% |
 | Tree | 31 | 18% |
-| Hash Table | 29 | 17% |
+| Hash Table | 29 | 16% |
 | Math | 26 | 15% |
 | Sorting | 23 | 13% |
 | Breadth-First Search | 22 | 13% |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
 | [Kruskal's Algorithm](Topics/kruskals-algorithm/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 12 |
+| [Linked List](Topics/linked-list/) | 13 |
 | [Longest Common Subsequence](Topics/longest-common-subsequence/) | 3 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
@@ -109,7 +109,7 @@ Contains topicwise list of solved problems.
 | [Quickselect](Topics/quickselect/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
-| [Recursion](Topics/recursion/) | 6 |
+| [Recursion](Topics/recursion/) | 7 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 11 |
