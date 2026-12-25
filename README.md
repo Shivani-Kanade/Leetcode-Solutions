@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 177 | 68 | 94 | 15 |
+| 178 | 68 | 95 | 15 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 10 days | 23 days | 56 |
+| 11 days | 23 days | 57 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-08 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 9 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 6 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 4 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
@@ -36,14 +36,14 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 74 | 42% |
 | String | 39 | 22% |
-| Depth-First Search | 34 | 19% |
+| Depth-First Search | 35 | 20% |
 | Dynamic Programming | 33 | 19% |
-| Binary Tree | 31 | 18% |
-| Tree | 31 | 18% |
+| Binary Tree | 31 | 17% |
+| Tree | 31 | 17% |
 | Hash Table | 29 | 16% |
-| Math | 26 | 15% |
+| Math | 27 | 15% |
+| Breadth-First Search | 23 | 13% |
 | Sorting | 23 | 13% |
-| Breadth-First Search | 22 | 12% |
 
 ## Topics
 
@@ -58,11 +58,11 @@ Contains topicwise list of solved problems.
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 31 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 12 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 13 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 23 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 24 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 5 |
-| [Depth-First Search](Topics/depth-first-search/) | 35 |
+| [Depth-First Search](Topics/depth-first-search/) | 36 |
 | [Design](Topics/design/) | 4 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -96,7 +96,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 27 |
+| [Math](Topics/math/) | 28 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
