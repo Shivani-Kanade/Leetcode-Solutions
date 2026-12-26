@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 179 | 69 | 95 | 15 |
+| 180 | 69 | 96 | 15 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-24 | 4 |
 | 2026-12-25 | 1 |
-| 2026-12-26 | 1 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
@@ -36,7 +36,7 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 75 | 42% |
 | String | 39 | 22% |
-| Depth-First Search | 35 | 20% |
+| Depth-First Search | 35 | 19% |
 | Dynamic Programming | 33 | 18% |
 | Binary Tree | 31 | 17% |
 | Tree | 31 | 17% |
@@ -58,7 +58,7 @@ Contains topicwise list of solved problems.
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 31 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 13 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 14 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
