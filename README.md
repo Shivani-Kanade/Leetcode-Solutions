@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 178 | 68 | 95 | 15 |
+| 179 | 69 | 95 | 15 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 23 days | 57 |
+| 12 days | 23 days | 58 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 9 |
 | 2026-12-15 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-24 | 4 |
 | 2026-12-25 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 74 | 42% |
+| Array | 75 | 42% |
 | String | 39 | 22% |
 | Depth-First Search | 35 | 20% |
-| Dynamic Programming | 33 | 19% |
+| Dynamic Programming | 33 | 18% |
 | Binary Tree | 31 | 17% |
 | Tree | 31 | 17% |
-| Hash Table | 29 | 16% |
+| Hash Table | 30 | 17% |
 | Math | 27 | 15% |
+| Sorting | 24 | 13% |
 | Breadth-First Search | 23 | 13% |
-| Sorting | 23 | 13% |
 
 ## Topics
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 75 |
+| [Array](Topics/array/) | 76 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
@@ -83,7 +83,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 11 |
 | [Greedy](Topics/greedy/) | 15 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 30 |
+| [Hash Table](Topics/hash-table/) | 31 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 12 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -112,9 +112,9 @@ Contains topicwise list of solved problems.
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 7 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 5 |
+| [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 11 |
-| [Sorting](Topics/sorting/) | 23 |
+| [Sorting](Topics/sorting/) | 24 |
 | [Stack](Topics/stack/) | 7 |
 | [String](Topics/string/) | 39 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
