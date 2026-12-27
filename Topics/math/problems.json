@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-25T02:46:43.846Z",
+  "updatedAt": "2026-12-27T03:11:15.272Z",
   "problems": [
     {
       "frontendId": "2",
@@ -564,6 +564,26 @@
           "path": "3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
           "sha": "5ee4fd447337aa432e6237bc61a7964308ba5266",
           "lastSyncedAt": "2026-12-12T01:20:48.895Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3894-traffic-signal-color.java",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.java",
+          "sha": "50a9fb884f25879d37938172e58198060464e246",
+          "lastSyncedAt": "2026-12-27T03:11:15.272Z"
         }
       ]
     }
