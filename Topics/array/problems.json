@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T01:18:22.923Z",
+  "updatedAt": "2026-12-28T01:29:35.342Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "0494-target-sum/0494-target-sum.java",
           "sha": "7466e9749d3546f9d84a08f8541165383ceef45f",
           "lastSyncedAt": "2026-11-21T06:27:02.711Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "495",
+      "title": "Teemo Attacking",
+      "slug": "teemo-attacking",
+      "problemName": "0495-teemo-attacking",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/teemo-attacking/",
+      "folderPath": "0495-teemo-attacking/",
+      "readmePath": "0495-teemo-attacking/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0495-teemo-attacking.java",
+          "path": "0495-teemo-attacking/0495-teemo-attacking.java",
+          "sha": "f904d0ceef25b9a7149d6b236baba58346589ef3",
+          "lastSyncedAt": "2026-12-28T01:29:35.342Z"
         }
       ]
     },
