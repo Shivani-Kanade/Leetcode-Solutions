@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T01:29:35.342Z",
+  "updatedAt": "2026-12-28T01:38:24.296Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "0495-teemo-attacking/0495-teemo-attacking.java",
           "sha": "f904d0ceef25b9a7149d6b236baba58346589ef3",
           "lastSyncedAt": "2026-12-28T01:29:35.342Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "500",
+      "title": "Keyboard Row",
+      "slug": "keyboard-row",
+      "problemName": "0500-keyboard-row",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/keyboard-row/",
+      "folderPath": "0500-keyboard-row/",
+      "readmePath": "0500-keyboard-row/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0500-keyboard-row.java",
+          "path": "0500-keyboard-row/0500-keyboard-row.java",
+          "sha": "6f59ee0827c00d827d09e36ad6b4286d90700a46",
+          "lastSyncedAt": "2026-12-28T01:38:24.296Z"
         }
       ]
     },
