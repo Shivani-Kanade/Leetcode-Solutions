@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 180 | 69 | 96 | 15 |
+| 182 | 70 | 97 | 15 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 12 days | 23 days | 58 |
+| 14 days | 23 days | 60 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
-| 2026-12-13 | 9 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 3 |
 | 2026-12-17 | 2 |
@@ -29,19 +27,21 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 4 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 2 |
+| 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 75 | 42% |
-| String | 39 | 22% |
+| Array | 76 | 42% |
+| String | 40 | 22% |
 | Depth-First Search | 35 | 19% |
 | Dynamic Programming | 33 | 18% |
 | Binary Tree | 31 | 17% |
 | Tree | 31 | 17% |
-| Hash Table | 30 | 17% |
-| Math | 27 | 15% |
+| Hash Table | 30 | 16% |
+| Math | 28 | 15% |
 | Sorting | 24 | 13% |
 | Breadth-First Search | 23 | 13% |
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 1 |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 76 |
+| [Array](Topics/array/) | 77 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
@@ -96,7 +96,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 28 |
+| [Math](Topics/math/) | 29 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -104,7 +104,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Number Theory](Topics/number-theory/) | 3 |
-| [Prefix Sum](Topics/prefix-sum/) | 15 |
+| [Prefix Sum](Topics/prefix-sum/) | 16 |
 | [Prim's Algorithm](Topics/prims-algorithm/) | 1 |
 | [Queue](Topics/queue/) | 3 |
 | [Quickselect](Topics/quickselect/) | 3 |
@@ -112,11 +112,11 @@ Contains topicwise list of solved problems.
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 7 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 6 |
+| [Simulation](Topics/simulation/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 11 |
 | [Sorting](Topics/sorting/) | 24 |
 | [Stack](Topics/stack/) | 7 |
-| [String](Topics/string/) | 39 |
+| [String](Topics/string/) | 40 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
