@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-28T01:38:24.296Z",
+  "updatedAt": "2026-12-29T02:01:50.430Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1484,6 +1484,26 @@
           "path": "3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.java",
           "sha": "84d81bd89de1e90327ff49ab6bbd0107477a86a3",
           "lastSyncedAt": "2026-12-18T15:22:18.295Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3530",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "problemName": "3530-maximum-profit-from-valid-topological-order-in-dag",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+      "folderPath": "3530-maximum-profit-from-valid-topological-order-in-dag/",
+      "readmePath": "3530-maximum-profit-from-valid-topological-order-in-dag/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "path": "3530-maximum-profit-from-valid-topological-order-in-dag/3530-maximum-profit-from-valid-topological-order-in-dag.java",
+          "sha": "bde048b24f05dc4a6782961e479e38ff1a72f4c6",
+          "lastSyncedAt": "2026-12-29T02:01:50.430Z"
         }
       ]
     },
