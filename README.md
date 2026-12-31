@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 186 | 73 | 97 | 16 |
+| 187 | 74 | 97 | 16 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 16 days | 23 days | 62 |
+| 17 days | 23 days | 63 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-17 | 2 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 9 |
 | 2026-12-20 | 4 |
@@ -29,13 +28,14 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 3 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 80 | 43% |
-| String | 42 | 23% |
+| String | 42 | 22% |
 | Depth-First Search | 35 | 19% |
 | Dynamic Programming | 34 | 18% |
 | Hash Table | 32 | 17% |
@@ -81,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
-| [Graph Theory](Topics/graph/) | 12 |
+| [Graph Theory](Topics/graph/) | 13 |
 | [Greedy](Topics/greedy/) | 15 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 33 |
