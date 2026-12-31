@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-25T02:46:43.846Z",
+  "updatedAt": "2026-12-31T15:41:15.966Z",
   "problems": [
     {
       "frontendId": "100",
@@ -84,6 +84,26 @@
           "path": "0103-binary-tree-zigzag-level-order-traversal/0103-binary-tree-zigzag-level-order-traversal.java",
           "sha": "36ad5330bcaded0f2a6ee66bc895ac653251bd91",
           "lastSyncedAt": "2026-10-23T16:10:20.185Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "104",
+      "title": "Maximum Depth of Binary Tree",
+      "slug": "maximum-depth-of-binary-tree",
+      "problemName": "0104-maximum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+      "folderPath": "0104-maximum-depth-of-binary-tree/",
+      "readmePath": "0104-maximum-depth-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0104-maximum-depth-of-binary-tree.java",
+          "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
+          "sha": "58fcb5253c427a9bdea1247f61e56ee65009d944",
+          "lastSyncedAt": "2026-12-31T15:41:15.966Z"
         }
       ]
     },
