@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 187 | 74 | 97 | 16 |
+| 188 | 75 | 97 | 16 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 3 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
@@ -36,14 +36,14 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 80 | 43% |
 | String | 42 | 22% |
-| Depth-First Search | 35 | 19% |
+| Depth-First Search | 36 | 19% |
 | Dynamic Programming | 34 | 18% |
+| Binary Tree | 32 | 17% |
 | Hash Table | 32 | 17% |
-| Binary Tree | 31 | 17% |
-| Tree | 31 | 17% |
+| Tree | 32 | 17% |
 | Math | 28 | 15% |
+| Breadth-First Search | 24 | 13% |
 | Sorting | 24 | 13% |
-| Breadth-First Search | 23 | 12% |
 
 ## Topics
 
@@ -56,14 +56,14 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 12 |
-| [Binary Tree](Topics/binary-tree/) | 31 |
+| [Binary Tree](Topics/binary-tree/) | 32 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 15 |
 | [Bitmask](Topics/bitmask/) | 1 |
 | [Borůvka's Algorithm](Topics/boruvkas-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 24 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 25 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Complete Knapsack](Topics/complete-knapsack/) | 2 |
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 5 |
-| [Depth-First Search](Topics/depth-first-search/) | 36 |
+| [Depth-First Search](Topics/depth-first-search/) | 37 |
 | [Design](Topics/design/) | 4 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -122,7 +122,7 @@ Contains topicwise list of solved problems.
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 3 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 32 |
+| [Tree](Topics/tree/) | 33 |
 | [Two Pointers](Topics/two-pointers/) | 13 |
 | [Union-Find](Topics/union-find/) | 7 |
 <!---LeetHub Summary End-->
