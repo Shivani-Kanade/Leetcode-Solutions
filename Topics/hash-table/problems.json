@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T01:48:51.597Z",
+  "updatedAt": "2027-01-01T01:48:22.442Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0205-isomorphic-strings/0205-isomorphic-strings.java",
           "sha": "a30cb2c69da562c4e641b50717dd698ccb29a45f",
           "lastSyncedAt": "2026-12-13T14:06:30.304Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "0219-contains-duplicate-ii/",
+      "readmePath": "0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "8a4c44df2eba18d56c11314f607e221ed1173b22",
+          "lastSyncedAt": "2027-01-01T01:48:22.442Z"
         }
       ]
     },
